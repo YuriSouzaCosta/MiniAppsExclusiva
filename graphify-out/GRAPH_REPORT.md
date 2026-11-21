@@ -1,16 +1,16 @@
-# Graph Report - PROJETO DOCKER  (2026-08-03)
+# Graph Report - PROJETO DOCKER  (2026-09-09)
 
 ## Corpus Check
-- 118 files · ~197,115 words
+- 211 files · ~229,383 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 750 nodes · 980 edges · 56 communities (47 shown, 9 thin omitted)
-- Extraction: 89% EXTRACTED · 11% INFERRED · 0% AMBIGUOUS · INFERRED: 112 edges (avg confidence: 0.5)
+- 1358 nodes · 1736 edges · 153 communities (130 shown, 23 thin omitted)
+- Extraction: 90% EXTRACTED · 10% INFERRED · 0% AMBIGUOUS · INFERRED: 169 edges (avg confidence: 0.5)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `a2e38c61`
+- Built from commit: `759bd011`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -66,57 +66,158 @@
 - scriptPendencia.js
 - run_ddl.js
 - test_fin.js
+- dreController.js
+- blingClient.js
+- markupController.js
+- itau_sispag.py
+- Estrutura do Banco de Dados — ERP Sankhya (Oracle)
+- comprasMarcasController.js
+- 7. Controllers — funções exportadas
+- package.json
+- analise-transferencias-modern.js
+- compras-marcas.js
+- dre-resumo.test.js
+- faturamento-marcas.js
+- entradaSaidaController.js
+- receitaDespesaController.js
+- report-loading.js
+- Estrutura Sankhya usada pela baixa de boletos
+- 11. Tabelas / views do banco (Sankhya/Oracle)
+- Q: as entrada que são as notas devem puxar tudo que estiver importado para o portal de importação xml memso que não esteja lançada ainda , pq eu preciso saber a entrada real que teve e não o que tava somente lançado
+- Q: crie um painel de administração de categorias do painel principal
+- Q: e se eu quiser sumir com uma pagina mas não quero deletala quero somente fazer ela não aparecer mais
+- Q: só posso alterar 1 por vez, não posso alterar mais de 1 usuário ou painel
+- Q: relatorio Entrada x Saída ORA-01722 invalid number
+- Q: Integrar notas fiscais emitidas do Bling ao relatório Entrada x Saída conforme o período do filtro
+- Q: Corrigir autenticação e vinculação do Bling da SG no Entrada x Saída
+- Q: Painel Entrada x Saída não consulta nem mostra os valores do Bling no período
+- Q: Adaptar o relatório de Markup do PBIX para a aplicação com visual moderno nas cores da logo
+- Q: Mostrar o valor de venda em cima de cada barra do gráfico de Markup
+- Q: Usar no Markup a fórmula DAX informada de percentual de desconto
+- Q: Corrigir Markup para RB Markup dividido pelo custo total
+- Q: O relatório de Markup está considerando devoluções?
+- Q: Para produtos sem preço de custo considerar metade do valor da última venda
+- Q: Relatório Entrada x Saída não carrega e parece estar em loop
+- Q: Melhorar filtros visuais do Markup e fazer números completos caberem nos cards
+- Q: Deixar mais escura a fonte dentro dos filtros do Markup
+- Q: Ajustar círculo decorativo do título que ultrapassou a borda
+- Q: Restaurar círculo parcial grande no título do Markup
+- Q: Restringir valores do Bling no Entrada x Saída às empresas 4 e 5
+- Q: Excluir bonificação, vale funcionário e devolução do relatório de Markup
+- Q: Corrigir valores do Faturamento por Vendedor com as exclusões comerciais do Markup
+- Q: Separar TOPs de venda e devolução no Faturamento por Vendedor
+- Q: Nas TOPs de venda, reconhecer somente a parte da nota além do crédito de cliente
+- Q: Alinhar venda bruta e líquida do Markup ao faturamento e adicionar loading
+- Q: Criar caminho e tela inicial do relatório DRE
+- Q: Estruturar a DRE com valores e percentuais sobre Receita Bruta
+- Q: Adicionar despesas operacionais e subtítulos à tela DRE
+- Q: Permitir DRE por empresa ou grupo consolidado
+- Q: Inserir Lucro Bruto antes do Resultado Operacional na DRE
+- Q: Adicionar Despesas Financeiras e Lucro Líquido à DRE
+- Q: Configurar Grupo Centro e Grupo Sul na DRE
+- Q: Conectar Receita Bruta e Receita Líquida da DRE à regra validada anteriormente
+- Q: Calcular Impostos sobre vendas da DRE pela TGFFIN
+- Q: Calcular Comissões sobre vendas da DRE pela TGFFIN
+- Q: Calcular Deduções da Receita e abrir detalhamento por parceiro nas linhas analíticas da DRE
+- Q: Configurar Custos Variáveis da DRE por naturezas da TGFFIN
+- Q: Configurar Gastos com Pessoal da DRE por naturezas da TGFFIN
+- Q: Configurar Utilidades e Serviços da DRE por naturezas da TGFFIN
+- Q: do relatorio de entrada x saida remova o modulo do bling esta pesando muito , deixa sem consultar por hora
+- Q: faça todas as telas serem responsivas ainda temos monitores com resolução menor que hd aqui na empresa
+- Q: ajusta os numeros dos card , pq os numeros tão muito grandes ficando fora de grade
+- Q: Criar dois relatorios: faturamento por vendedor e marca; e marca agrupada por linha, com valor, itens, produtos unicos e vendas.
+- Q: Criar relatorio de compra por marca semelhante ao faturamento por marca
+- Q: Automatizar deploy do localhost por SFTP para /var/www/PROJETO com PM2 sem Docker
+- Q: Analisar PBIX 11 - TRANSFERENCIA ENTRE LOJAS e criar relatorio web moderno e simplificado
+- acompanhamentoNotasRoutes.js
+- dreRoutes.js
+- entradaSaidaRoutes.js
+- markupRoutes.js
+- receitaDespesaRoutes.js
+- requisicoesRoutes.js
+- Deploy por SFTP
+- TSICTA — Referência de Colunas (Contas Bancárias Sankhya)
+- 4. Bootstrap — `app.js`
+- coletorRoutes.js
+- bcrypt
+- bootstrap-icons
+- cookie-parser
+- cors
+- dotenv
+- ejs
+- exceljs
+- fs
+- jsonwebtoken
+- multer
+- path
+- projeto
+- sqlite3
+- upload
+- gerenciamentoCategoriasController.js
+- express
+- fluxoCaixaRoutes.js
+- fluxo-caixa-resumo.js
+- acompanhamentoFinanceiroRoutes.js
+- fluxo-caixa-detalhes.js
+- gerenciamentoUsuariosController.js
+- body-parser
 
 ## God Nodes (most connected - your core abstractions)
-1. `6. Catálogo completo de rotas e endpoints` - 21 edges
-2. `montar_dados()` - 16 edges
-3. `ensureAuth()` - 14 edges
+1. `ensureAuth()` - 23 edges
+2. `6. Catálogo completo de rotas e endpoints` - 22 edges
+3. `montar_dados()` - 18 edges
 4. `ESTRUTURA COMPLETA DO PROJETO — "PROJETO DOCKER"` - 13 edges
 5. `7. Controllers — funções exportadas` - 11 edges
-6. `podeSeparar()` - 9 edges
-7. `RESUMO DO PROJETO — "PROJETO DOCKER"` - 9 edges
-8. `r2()` - 8 edges
-9. `carregar()` - 8 edges
-10. `carregaPedidosFeitos()` - 7 edges
+6. `Estrutura do Banco de Dados — ERP Sankhya (Oracle)` - 11 edges
+7. `r2()` - 9 edges
+8. `podeSeparar()` - 9 edges
+9. `RESUMO DO PROJETO — "PROJETO DOCKER"` - 9 edges
+10. `filtroTipoNegociacao()` - 8 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `screens()` --calls--> `loadRules()`  [EXTRACTED]
+  controllers/gerenciamentoUsuariosController.js → config/screenPermissions.js
+- `index()` --calls--> `loadMenu()`  [EXTRACTED]
+  controllers/gerenciamentoCategoriasController.js → config/menuCatalog.js
+- `assignApp()` --references--> `APPS`  [EXTRACTED]
+  controllers/gerenciamentoCategoriasController.js → config/menuCatalog.js
+- `updateScreenRoles()` --references--> `SCREENS`  [EXTRACTED]
+  controllers/gerenciamentoUsuariosController.js → config/screenPermissions.js
 - `postPdvLogin()` --calls--> `authenticatePdv()`  [EXTRACTED]
-  controllers/pdvController.js → middleware/authMiddleware.js
-- `postPdvLogin()` --calls--> `generateToken()`  [EXTRACTED]
   controllers/pdvController.js → middleware/authMiddleware.js
 
 ## Import Cycles
 - None detected.
 
-## Communities (56 total, 9 thin omitted)
+## Communities (153 total, 23 thin omitted)
 
 ### Community 0 - "dependencies"
-Cohesion: 0.04
-Nodes (48): bcrypt, body-parser, bootstrap-icons, cookie-parser, cors, dotenv, ejs, exceljs (+40 more)
+Cohesion: 0.18
+Nodes (11): bcrypt, exceljs, moment, multer, dependencies, bcrypt, exceljs, moment (+3 more)
 
 ### Community 1 - "pos.js"
 Cohesion: 0.07
 Nodes (45): allBrands, allPaymentMethods, cart, checkAndCreateHeader(), clientNameInput, closeBrandModal(), closeMobileCart(), closeModal() (+37 more)
 
 ### Community 2 - "ocr_boleto.py"
-Cohesion: 0.07
-Nodes (42): decode_barcode(), detectar_tipo(), get_ocr(), main(), montar_dados(), ocr_image(), page_native_text(), page_to_image() (+34 more)
+Cohesion: 0.06
+Nodes (51): _carregar_parsers(), _configurar_tesseract(), decode_barcode(), detectar_modelo_pdf(), detectar_tipo(), linha_para_barcode(), main(), montar_dados() (+43 more)
 
 ### Community 3 - "faturamentoController.js"
-Cohesion: 0.13
-Nodes (28): anoAnterior(), apiDados(), apiHeatmap(), apiMetas(), apiMetaSet(), apiPainel(), apiStream(), apiVendedor() (+20 more)
+Cohesion: 0.11
+Nodes (37): anoAnterior(), apiDados(), apiFiltros(), apiHeatmap(), apiMarcas(), apiMetas(), apiMetaSet(), apiPainel() (+29 more)
 
 ### Community 4 - "orcamentoOCRController.js"
 Cohesion: 0.07
 Nodes (24): db, excelColToNum(), ExcelJS, executarPython(), fs, path, preencherExcel(), processarImagem() (+16 more)
 
 ### Community 5 - "ESTRUTURA COMPLETA DO PROJETO — "PROJETO DOCKER""
-Cohesion: 0.06
-Nodes (31): 10. Docker, 11. Tabelas / views do banco (Sankhya/Oracle), 12. Pontos de atenção / bugs conhecidos, 1. Visão geral, 2. Stack tecnológica, 3. Árvore de diretórios comentada, 4.1 Middlewares globais, 4.2 Proteção de rotas (+23 more)
+Cohesion: 0.17
+Nodes (11): 10. Docker, 12. Pontos de atenção / bugs conhecidos, 1. Visão geral, 2. Stack tecnológica, 3. Árvore de diretórios comentada, 5. Autenticação — `middleware/authMiddleware.js`, 8. Views, 9. Python — OCR de Orçamento (+3 more)
 
 ### Community 6 - "app.js"
-Cohesion: 0.07
-Nodes (28): acompanhamentoFinanceiroRoutes, acompanhamentoNotasLiteRoutes, acompanhamentoNotasRoutes, analiseTransferenciasRoutes, app, authMiddleware, authRoutes, baixaBoletosRoutes (+20 more)
+Cohesion: 0.05
+Nodes (39): acompanhamentoFinanceiroRoutes, acompanhamentoNotasLiteRoutes, acompanhamentoNotasRoutes, analiseTransferenciasRoutes, app, authMiddleware, authRoutes, baixaBoletosRoutes (+31 more)
 
 ### Community 8 - "requisicoesController.js"
 Cohesion: 0.13
@@ -132,11 +233,11 @@ Nodes (15): apagarPedido(), carregaPedidosFeitos(), carregarPedidos(), exportarP
 
 ### Community 11 - "pdvController.js"
 Cohesion: 0.10
-Nodes (11): authMiddleware, db, getManagerDashboard(), getMyOrders(), getSalesDashboard(), moment, oracledb, authMiddleware (+3 more)
+Nodes (12): authMiddleware, db, getManagerDashboard(), getMyOrders(), getSalesDashboard(), moment, oracledb, authMiddleware (+4 more)
 
 ### Community 12 - "6. Catálogo completo de rotas e endpoints"
-Cohesion: 0.10
-Nodes (21): 6.10 Pedidos de Compra (`/` — paths de topo) — `pedidoComprasRoutes`, 6.11 Transferências (`/transferencias`) — `transferenciasRoutes`, 6.12 Análise de Transferências (`/analise-transferencias`) — `analiseTransferenciasRoutes`, 6.13 Requisições entre Lojas (`/requisicoes`) — `requisicoesRoutes`, 6.14 Orçamento OCR (`/orcamento-ocr`) — `orcamentoOCR.js`, 6.15 Faturamento (`/faturamento`) — `faturamentoRoutes`, 6.16 Acompanhamento de Notas (`/acompanhamento-notas`) — 👑 ADMIN, 6.17 Acompanhamento de Notas Lite (`/acompanhamento-notas-lite`) (+13 more)
+Cohesion: 0.09
+Nodes (22): 6.10 Pedidos de Compra (`/` — paths de topo) — `pedidoComprasRoutes`, 6.11 Transferências (`/transferencias`) — `transferenciasRoutes`, 6.12 Análise de Transferências (`/analise-transferencias`) — `analiseTransferenciasRoutes`, 6.13 Requisições entre Lojas (`/requisicoes`) — `requisicoesRoutes`, 6.14 Orçamento OCR (`/orcamento-ocr`) — `orcamentoOCR.js`, 6.15.1 Compras por Marca (`/compras-marcas`), 6.15 Faturamento (`/faturamento`) — `faturamentoRoutes`, 6.16 Acompanhamento de Notas (`/acompanhamento-notas`) — 👑 ADMIN (+14 more)
 
 ### Community 13 - "nova.js"
 Cohesion: 0.14
@@ -151,8 +252,8 @@ Cohesion: 0.19
 Nodes (14): clean_description(), detect_horizontal_lines(), extract_items(), normalize_text(), parse_line(), parse_number(), process_image(), Detecta linhas horizontais na imagem usando OpenCV e retorna seus valores Y orde (+6 more)
 
 ### Community 16 - "baixaBoletosController.js"
-Cohesion: 0.19
-Nodes (11): apiBaixar(), apiUpload(), casarBoleto(), db, executarPythonBoleto(), fs, montarTitulo(), path (+3 more)
+Cohesion: 0.08
+Nodes (27): apiBaixar(), apiBuscarPorCodparc(), apiUpload(), buscarCnpjsMapeados(), buscarContaBancaria(), casarBoleto(), codigoBarrasDaLinhaDigitavel(), criarMovimentoBancario() (+19 more)
 
 ### Community 17 - "contagemController.js"
 Cohesion: 0.15
@@ -175,24 +276,24 @@ Cohesion: 0.18
 Nodes (4): db, path, TOP_ENTRADA, TOPS_SQL
 
 ### Community 22 - "authMiddleware.js"
-Cohesion: 0.20
-Nodes (8): postPdvLogin(), authenticatePdv(), db, generateToken(), jwt, authMiddleware, express, router
+Cohesion: 0.12
+Nodes (13): requireRole(), controller, { ensureAuth, requireRole }, express, router, controller, { ensureAuth, requireRole }, express (+5 more)
 
 ### Community 23 - "ensureAuth"
-Cohesion: 0.18
-Nodes (9): ensureAuth(), { ensureAuth }, express, pedidoComprasController, router, { ensureAuth }, express, requisicoesController (+1 more)
+Cohesion: 0.40
+Nodes (4): { ensureAuth }, express, pedidoComprasController, router
 
 ### Community 24 - "acompanhamentoFinanceiroRoutes.js"
-Cohesion: 0.18
-Nodes (9): requireRole(), ctrl, { ensureAuth, requireRole }, express, router, ctrl, { ensureAuth, requireRole }, express (+1 more)
+Cohesion: 0.20
+Nodes (8): ensureAuth(), ctrl, { ensureAuth }, express, router, controller, { ensureAuth }, router
 
 ### Community 25 - "produtoRoutes.js"
 Cohesion: 0.20
 Nodes (6): db, oracledb, authMiddleware, express, produtoController, router
 
 ### Community 26 - "analiseTransferenciasController.js"
-Cohesion: 0.20
-Nodes (3): db, oracledb, TODO: Ajustar query conforme estrutura real da tabela de transferências
+Cohesion: 0.17
+Nodes (9): clausulaIn(), dashboard(), dataValida(), db, grupoEmpresaSql(), listaNumerica(), oracledb, r2() (+1 more)
 
 ### Community 27 - "script.js"
 Cohesion: 0.27
@@ -203,8 +304,8 @@ Cohesion: 0.20
 Nodes (9): 1. Stack Tecnológica, 2. Arquitetura, 3. Módulos da Aplicação, 4. Banco de Dados (Sankhya), 5. Docker, 6. Estado Atual (branch `PDV-EXC`), 7. Pontos de Atenção / Dívidas Técnicas, 8. Decisões Confirmadas (+1 more)
 
 ### Community 29 - "baixaBoletosRoutes.js"
-Cohesion: 0.20
-Nodes (9): ctrl, { ensureAuth, requireRole }, express, EXT_PERMITIDAS, multer, path, router, storageBoletos (+1 more)
+Cohesion: 0.27
+Nodes (10): db, DEFAULT_CATEGORIES, defaults(), loadMenu(), { loadRules, screenForPath }, db, enforceScreenAccess(), loadRules() (+2 more)
 
 ### Community 30 - "exportacaoRoutes.js"
 Cohesion: 0.22
@@ -235,8 +336,8 @@ Cohesion: 0.48
 Nodes (5): carregarAnalisePorLocal(), carregarAnalisePorProduto(), carregarTransferenciasFinalizadas(), carregarTransferenciasPendentes(), setupTabListeners()
 
 ### Community 41 - "acompanhamentoNotasLiteRoutes.js"
-Cohesion: 0.40
-Nodes (4): ctrl, { ensureAuth }, express, router
+Cohesion: 0.26
+Nodes (11): carregar(), falha(), receitaService, salvar(), CAMPOS, carregar(), db, erro() (+3 more)
 
 ### Community 42 - "consultaProdutosRoutes.js"
 Cohesion: 0.40
@@ -250,33 +351,362 @@ Nodes (4): controleCartaoController, { ensureAuth }, express, router
 Cohesion: 0.40
 Nodes (4): { ensureAuth }, express, faturamentoController, router
 
-### Community 45 - "analiseTransferenciasRoutes.js"
-Cohesion: 0.40
-Nodes (4): analiseTransferenciasController, { ensureAuth }, express, router
-
 ### Community 46 - "transferenciasRoutes.js"
 Cohesion: 0.40
 Nodes (4): { ensureAuth }, express, router, transferenciasController
 
+### Community 56 - "dreController.js"
+Cohesion: 0.09
+Nodes (29): bindsEmpresas(), CATEGORIAS, competenciaValida(), CREDITO_CLIENTE, db, detalhes(), EMPRESAS, empresasDaQuery() (+21 more)
+
+### Community 57 - "blingClient.js"
+Cohesion: 0.17
+Nodes (21): accessToken(), crypto, decrypt(), detailCache, encrypt(), encryptionKey(), fs, listHeaders() (+13 more)
+
+### Community 58 - "markupController.js"
+Cohesion: 0.17
+Nodes (13): CREDITO_CLIENTE, db, filtroTipoNegociacao(), inClause(), metrics(), movimentoMarkup(), numberList(), path (+5 more)
+
+### Community 59 - "itau_sispag.py"
+Cohesion: 0.22
+Nodes (12): _data(), detect(), _linha_para_barcode(), _numero(), _parse_bloco(), parse_pdf(), Extrai todos os campos de um bloco de texto de um comprovante., Retorna True se o texto corresponde ao modelo Itaú Sispag. (+4 more)
+
+### Community 60 - "Estrutura do Banco de Dados — ERP Sankhya (Oracle)"
+Cohesion: 0.17
+Nodes (11): 10. O que já existe no projeto (para reaproveitar), 1. O que é, 2. Conexão, 3. Como consultar, 4. Tabelas principais, 5. Relacionamentos-chave, 6. Campos importantes de TGFCAB e TGFFIN, 7. Armadilhas (aprendidas na prática — leia antes de escrever queries) (+3 more)
+
+### Community 61 - "comprasMarcasController.js"
+Cohesion: 0.38
+Nodes (11): APPS, assignApp(), cleanIcon(), cleanKey(), create(), db, { loadMenu, APPS }, redirect() (+3 more)
+
+### Community 62 - "7. Controllers — funções exportadas"
+Cohesion: 0.18
+Nodes (11): 7. Controllers — funções exportadas, `acompanhamentoFinanceiroController.js` (2 exports), `acompanhamentoNotasController.js` (6 exports), Controllers pequenos, `faturamentoController.js` (11 exports), `orcamentoOCRController.js` (7 exports), `pdvController.js` (13 exports), `pedidos/pedidoComprasController.js` (24 exports) (+3 more)
+
+### Community 63 - "package.json"
+Cohesion: 0.18
+Nodes (10): author, description, keywords, license, main, name, scripts, deploy (+2 more)
+
+### Community 64 - "analise-transferencias-modern.js"
+Cohesion: 0.36
+Nodes (8): count(), fill(), load(), partnerRows(), render(), renderGroups(), renderItems(), renderTransferDetails()
+
+### Community 65 - "compras-marcas.js"
+Cohesion: 0.36
+Nodes (8): appendMany(), cascade(), count(), fill(), filtros(), load(), render(), wireMulti()
+
+### Community 66 - "dre-resumo.test.js"
+Cohesion: 0.24
+Nodes (7): calcularDre(), carregarDre(), assert, { calcularDre }, fs, { test }, vm
+
+### Community 67 - "faturamento-marcas.js"
+Cohesion: 0.36
+Nodes (8): appendMany(), cascade(), count(), fill(), filtros(), load(), render(), wireMulti()
+
+### Community 68 - "entradaSaidaController.js"
+Cohesion: 0.31
+Nodes (6): apiResumo(), dataValida(), db, EMPRESAS_RELATORIO, path, TOPS_SAIDA_FISCAL
+
+### Community 69 - "receitaDespesaController.js"
+Cohesion: 0.32
+Nodes (5): apiResumo(), dataValida(), db, opcao(), path
+
+### Community 70 - "report-loading.js"
+Cohesion: 0.53
+Nodes (4): begin(), build(), finish(), reveal()
+
+### Community 71 - "Estrutura Sankhya usada pela baixa de boletos"
+Cohesion: 0.40
+Nodes (4): Estrutura Sankhya usada pela baixa de boletos, Fontes de dados, Regra de identificação, Segurança da baixa
+
+### Community 72 - "11. Tabelas / views do banco (Sankhya/Oracle)"
+Cohesion: 0.40
+Nodes (5): 11. Tabelas / views do banco (Sankhya/Oracle), Padrão Sankhya, Procedures PL/SQL (integração), Tabelas customizadas (JIVA. / AD_. / YSC.), Views customizadas
+
+### Community 73 - "Q: as entrada que são as notas devem puxar tudo que estiver importado para o portal de importação xml memso que não esteja lançada ainda , pq eu preciso saber a entrada real que teve e não o que tava somente lançado"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: as entrada que são as notas devem puxar tudo que estiver importado para o portal de importação xml memso que não esteja lançada ainda , pq eu preciso saber a entrada real que teve e não o que tava somente lançado, Source Nodes
+
+### Community 74 - "Q: crie um painel de administração de categorias do painel principal"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: crie um painel de administração de categorias do painel principal, Source Nodes
+
+### Community 75 - "Q: e se eu quiser sumir com uma pagina mas não quero deletala quero somente fazer ela não aparecer mais"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: e se eu quiser sumir com uma pagina mas não quero deletala quero somente fazer ela não aparecer mais, Source Nodes
+
+### Community 76 - "Q: só posso alterar 1 por vez, não posso alterar mais de 1 usuário ou painel"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: só posso alterar 1 por vez, não posso alterar mais de 1 usuário ou painel, Source Nodes
+
+### Community 77 - "Q: relatorio Entrada x Saída ORA-01722 invalid number"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: relatorio Entrada x Saída ORA-01722 invalid number, Source Nodes
+
+### Community 78 - "Q: Integrar notas fiscais emitidas do Bling ao relatório Entrada x Saída conforme o período do filtro"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Integrar notas fiscais emitidas do Bling ao relatório Entrada x Saída conforme o período do filtro, Source Nodes
+
+### Community 79 - "Q: Corrigir autenticação e vinculação do Bling da SG no Entrada x Saída"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Corrigir autenticação e vinculação do Bling da SG no Entrada x Saída, Source Nodes
+
+### Community 80 - "Q: Painel Entrada x Saída não consulta nem mostra os valores do Bling no período"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Painel Entrada x Saída não consulta nem mostra os valores do Bling no período, Source Nodes
+
+### Community 81 - "Q: Adaptar o relatório de Markup do PBIX para a aplicação com visual moderno nas cores da logo"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Adaptar o relatório de Markup do PBIX para a aplicação com visual moderno nas cores da logo, Source Nodes
+
+### Community 82 - "Q: Mostrar o valor de venda em cima de cada barra do gráfico de Markup"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Mostrar o valor de venda em cima de cada barra do gráfico de Markup, Source Nodes
+
+### Community 83 - "Q: Usar no Markup a fórmula DAX informada de percentual de desconto"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Usar no Markup a fórmula DAX informada de percentual de desconto, Source Nodes
+
+### Community 84 - "Q: Corrigir Markup para RB Markup dividido pelo custo total"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Corrigir Markup para RB Markup dividido pelo custo total, Source Nodes
+
+### Community 85 - "Q: O relatório de Markup está considerando devoluções?"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: O relatório de Markup está considerando devoluções?, Source Nodes
+
+### Community 86 - "Q: Para produtos sem preço de custo considerar metade do valor da última venda"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Para produtos sem preço de custo considerar metade do valor da última venda, Source Nodes
+
+### Community 87 - "Q: Relatório Entrada x Saída não carrega e parece estar em loop"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Relatório Entrada x Saída não carrega e parece estar em loop, Source Nodes
+
+### Community 88 - "Q: Melhorar filtros visuais do Markup e fazer números completos caberem nos cards"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Melhorar filtros visuais do Markup e fazer números completos caberem nos cards, Source Nodes
+
+### Community 89 - "Q: Deixar mais escura a fonte dentro dos filtros do Markup"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Deixar mais escura a fonte dentro dos filtros do Markup, Source Nodes
+
+### Community 90 - "Q: Ajustar círculo decorativo do título que ultrapassou a borda"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Ajustar círculo decorativo do título que ultrapassou a borda, Source Nodes
+
+### Community 91 - "Q: Restaurar círculo parcial grande no título do Markup"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Restaurar círculo parcial grande no título do Markup, Source Nodes
+
+### Community 92 - "Q: Restringir valores do Bling no Entrada x Saída às empresas 4 e 5"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Restringir valores do Bling no Entrada x Saída às empresas 4 e 5, Source Nodes
+
+### Community 93 - "Q: Excluir bonificação, vale funcionário e devolução do relatório de Markup"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Excluir bonificação, vale funcionário e devolução do relatório de Markup, Source Nodes
+
+### Community 94 - "Q: Corrigir valores do Faturamento por Vendedor com as exclusões comerciais do Markup"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Corrigir valores do Faturamento por Vendedor com as exclusões comerciais do Markup, Source Nodes
+
+### Community 95 - "Q: Separar TOPs de venda e devolução no Faturamento por Vendedor"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Separar TOPs de venda e devolução no Faturamento por Vendedor, Source Nodes
+
+### Community 96 - "Q: Nas TOPs de venda, reconhecer somente a parte da nota além do crédito de cliente"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Nas TOPs de venda, reconhecer somente a parte da nota além do crédito de cliente, Source Nodes
+
+### Community 97 - "Q: Alinhar venda bruta e líquida do Markup ao faturamento e adicionar loading"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Alinhar venda bruta e líquida do Markup ao faturamento e adicionar loading, Source Nodes
+
+### Community 98 - "Q: Criar caminho e tela inicial do relatório DRE"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Criar caminho e tela inicial do relatório DRE, Source Nodes
+
+### Community 99 - "Q: Estruturar a DRE com valores e percentuais sobre Receita Bruta"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Estruturar a DRE com valores e percentuais sobre Receita Bruta, Source Nodes
+
+### Community 100 - "Q: Adicionar despesas operacionais e subtítulos à tela DRE"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Adicionar despesas operacionais e subtítulos à tela DRE, Source Nodes
+
+### Community 101 - "Q: Permitir DRE por empresa ou grupo consolidado"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Permitir DRE por empresa ou grupo consolidado, Source Nodes
+
+### Community 102 - "Q: Inserir Lucro Bruto antes do Resultado Operacional na DRE"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Inserir Lucro Bruto antes do Resultado Operacional na DRE, Source Nodes
+
+### Community 103 - "Q: Adicionar Despesas Financeiras e Lucro Líquido à DRE"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Adicionar Despesas Financeiras e Lucro Líquido à DRE, Source Nodes
+
+### Community 104 - "Q: Configurar Grupo Centro e Grupo Sul na DRE"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Configurar Grupo Centro e Grupo Sul na DRE, Source Nodes
+
+### Community 105 - "Q: Conectar Receita Bruta e Receita Líquida da DRE à regra validada anteriormente"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Conectar Receita Bruta e Receita Líquida da DRE à regra validada anteriormente, Source Nodes
+
+### Community 106 - "Q: Calcular Impostos sobre vendas da DRE pela TGFFIN"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Calcular Impostos sobre vendas da DRE pela TGFFIN, Source Nodes
+
+### Community 107 - "Q: Calcular Comissões sobre vendas da DRE pela TGFFIN"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Calcular Comissões sobre vendas da DRE pela TGFFIN, Source Nodes
+
+### Community 108 - "Q: Calcular Deduções da Receita e abrir detalhamento por parceiro nas linhas analíticas da DRE"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Calcular Deduções da Receita e abrir detalhamento por parceiro nas linhas analíticas da DRE, Source Nodes
+
+### Community 109 - "Q: Configurar Custos Variáveis da DRE por naturezas da TGFFIN"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Configurar Custos Variáveis da DRE por naturezas da TGFFIN, Source Nodes
+
+### Community 110 - "Q: Configurar Gastos com Pessoal da DRE por naturezas da TGFFIN"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Configurar Gastos com Pessoal da DRE por naturezas da TGFFIN, Source Nodes
+
+### Community 111 - "Q: Configurar Utilidades e Serviços da DRE por naturezas da TGFFIN"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Configurar Utilidades e Serviços da DRE por naturezas da TGFFIN, Source Nodes
+
+### Community 112 - "Q: do relatorio de entrada x saida remova o modulo do bling esta pesando muito , deixa sem consultar por hora"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: do relatorio de entrada x saida remova o modulo do bling esta pesando muito , deixa sem consultar por hora, Source Nodes
+
+### Community 113 - "Q: faça todas as telas serem responsivas ainda temos monitores com resolução menor que hd aqui na empresa"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: faça todas as telas serem responsivas ainda temos monitores com resolução menor que hd aqui na empresa, Source Nodes
+
+### Community 114 - "Q: ajusta os numeros dos card , pq os numeros tão muito grandes ficando fora de grade"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: ajusta os numeros dos card , pq os numeros tão muito grandes ficando fora de grade, Source Nodes
+
+### Community 115 - "Q: Criar dois relatorios: faturamento por vendedor e marca; e marca agrupada por linha, com valor, itens, produtos unicos e vendas."
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Criar dois relatorios: faturamento por vendedor e marca; e marca agrupada por linha, com valor, itens, produtos unicos e vendas., Source Nodes
+
+### Community 116 - "Q: Criar relatorio de compra por marca semelhante ao faturamento por marca"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Criar relatorio de compra por marca semelhante ao faturamento por marca, Source Nodes
+
+### Community 117 - "Q: Automatizar deploy do localhost por SFTP para /var/www/PROJETO com PM2 sem Docker"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Automatizar deploy do localhost por SFTP para /var/www/PROJETO com PM2 sem Docker, Source Nodes
+
+### Community 118 - "Q: Analisar PBIX 11 - TRANSFERENCIA ENTRE LOJAS e criar relatorio web moderno e simplificado"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: Analisar PBIX 11 - TRANSFERENCIA ENTRE LOJAS e criar relatorio web moderno e simplificado, Source Nodes
+
+### Community 119 - "acompanhamentoNotasRoutes.js"
+Cohesion: 0.40
+Nodes (4): ctrl, { ensureAuth }, express, router
+
+### Community 120 - "dreRoutes.js"
+Cohesion: 0.40
+Nodes (4): controller, { ensureAuth }, express, router
+
+### Community 121 - "entradaSaidaRoutes.js"
+Cohesion: 0.40
+Nodes (4): controller, { ensureAuth }, express, router
+
+### Community 122 - "markupRoutes.js"
+Cohesion: 0.40
+Nodes (4): controller, { ensureAuth }, express, router
+
+### Community 123 - "receitaDespesaRoutes.js"
+Cohesion: 0.40
+Nodes (4): controller, { ensureAuth }, express, router
+
+### Community 124 - "requisicoesRoutes.js"
+Cohesion: 0.40
+Nodes (4): { ensureAuth }, express, requisicoesController, router
+
+### Community 125 - "Deploy por SFTP"
+Cohesion: 0.50
+Nodes (3): Acesso sem digitar senha, Configuracao, Deploy por SFTP
+
+### Community 126 - "TSICTA — Referência de Colunas (Contas Bancárias Sankhya)"
+Cohesion: 0.50
+Nodes (3): Colunas completas, Observações críticas, TSICTA — Referência de Colunas (Contas Bancárias Sankhya)
+
+### Community 127 - "4. Bootstrap — `app.js`"
+Cohesion: 0.50
+Nodes (4): 4.1 Middlewares globais, 4.2 Proteção de rotas, 4.3 Montagem dos routers (ordem = ordem de `app.use`), 4. Bootstrap — `app.js`
+
+### Community 128 - "coletorRoutes.js"
+Cohesion: 0.20
+Nodes (8): postPdvLogin(), authenticatePdv(), db, generateToken(), jwt, authMiddleware, express, router
+
+### Community 129 - "bcrypt"
+Cohesion: 0.40
+Nodes (4): ctrl, { ensureAuth }, express, router
+
+### Community 133 - "dotenv"
+Cohesion: 0.33
+Nodes (5): dotenv, oracledb, dotenv, oracledb, Cria a tabela de receita manual se ela ainda não existir.
+
+### Community 135 - "exceljs"
+Cohesion: 0.42
+Nodes (9): atualizarTotal(), bind(), confirmar(), container(), formulario(), modal(), render(), salvar() (+1 more)
+
+### Community 138 - "multer"
+Cohesion: 0.40
+Nodes (4): analiseTransferenciasController, { ensureAuth }, express, router
+
+### Community 139 - "path"
+Cohesion: 0.27
+Nodes (8): addIn(), apiDados(), db, numeros(), path, r2(), textos(), validData()
+
+### Community 141 - "sqlite3"
+Cohesion: 0.09
+Nodes (29): bindsEmpresas(), CATEGORIAS, competenciaValida(), CREDITO_CLIENTE, db, detalhes(), EMPRESAS, empresasDaQuery() (+21 more)
+
+### Community 147 - "fluxoCaixaRoutes.js"
+Cohesion: 0.33
+Nodes (5): controller, { ensureAuth }, express, receitaManual, router
+
+### Community 148 - "fluxo-caixa-resumo.js"
+Cohesion: 0.83
+Nodes (3): atualizarTelaFluxoCaixa(), calcularDre(), carregarDre()
+
+### Community 151 - "gerenciamentoUsuariosController.js"
+Cohesion: 0.25
+Nodes (5): SCREENS, db, screens(), { SCREENS, NO_ROLES, loadRules }, updateScreenRoles()
+
 ## Knowledge Gaps
-- **297 isolated node(s):** `express`, `bodyParser`, `cookieParser`, `path`, `cors` (+292 more)
+- **577 isolated node(s):** `express`, `bodyParser`, `cookieParser`, `path`, `cors` (+572 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **9 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **23 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+
+## Work-memory lessons
+
+**Preferred sources** — corroborated by past sessions; start here.
+- `faturamentoController.js` (4× useful, score=3.167109502)
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `ensureAuth()` connect `ensureAuth` to `calculadoraCustoRoutes.js`, `orcamentoOCRController.js`, `acompanhamentoNotasLiteRoutes.js`, `consultaProdutosRoutes.js`, `controleCartaoRoutes.js`, `faturamentoRoutes.js`, `analiseTransferenciasRoutes.js`, `transferenciasRoutes.js`, `authMiddleware.js`, `acompanhamentoFinanceiroRoutes.js`, `baixaBoletosRoutes.js`?**
-  _High betweenness centrality (0.011) - this node is a cross-community bridge._
-- **Why does `ESTRUTURA COMPLETA DO PROJETO — "PROJETO DOCKER"` connect `ESTRUTURA COMPLETA DO PROJETO — "PROJETO DOCKER"` to `6. Catálogo completo de rotas e endpoints`?**
-  _High betweenness centrality (0.004) - this node is a cross-community bridge._
+- **Why does `ensureAuth()` connect `acompanhamentoFinanceiroRoutes.js` to `coletorRoutes.js`, `bcrypt`, `orcamentoOCRController.js`, `multer`, `baixaBoletosController.js`, `fluxoCaixaRoutes.js`, `authMiddleware.js`, `ensureAuth`, `calculadoraCustoRoutes.js`, `consultaProdutosRoutes.js`, `controleCartaoRoutes.js`, `faturamentoRoutes.js`, `transferenciasRoutes.js`, `acompanhamentoNotasRoutes.js`, `dreRoutes.js`, `entradaSaidaRoutes.js`, `markupRoutes.js`, `receitaDespesaRoutes.js`, `requisicoesRoutes.js`?**
+  _High betweenness centrality (0.007) - this node is a cross-community bridge._
+- **Why does `dependencies` connect `dependencies` to `bootstrap-icons`, `cookie-parser`, `cors`, `dotenv`, `ejs`, `fs`, `jsonwebtoken`, `projeto`, `upload`, `gerenciamentoCategoriasController.js`, `express`, `acompanhamentoFinanceiroRoutes.js`, `body-parser`, `package.json`?**
+  _High betweenness centrality (0.002) - this node is a cross-community bridge._
 - **What connects `express`, `bodyParser`, `cookieParser` to the rest of the system?**
-  _297 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `dependencies` be split into smaller, more focused modules?**
-  _Cohesion score 0.04081632653061224 - nodes in this community are weakly interconnected._
+  _577 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `pos.js` be split into smaller, more focused modules?**
   _Cohesion score 0.0726950354609929 - nodes in this community are weakly interconnected._
 - **Should `ocr_boleto.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.07308970099667775 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06033182503770739 - nodes in this community are weakly interconnected._
 - **Should `faturamentoController.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.1268939393939394 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.10801393728222997 - nodes in this community are weakly interconnected._
+- **Should `orcamentoOCRController.js` be split into smaller, more focused modules?**
+  _Cohesion score 0.06818181818181818 - nodes in this community are weakly interconnected._

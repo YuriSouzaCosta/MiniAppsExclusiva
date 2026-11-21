@@ -1,27 +1,27 @@
 {
   ".claude/settings.json": {
-    "mtime": 1785518192.5131884,
+    "mtime": 1785949251.491357,
     "ast_hash": "5cec4c5e5e204531861948d2bb7210e7",
     "semantic_hash": ""
   },
   ".vscode/extensions.json": {
-    "mtime": 1784900733.4975107,
+    "mtime": 1785949251.4953587,
     "ast_hash": "c426b209892996900bd5c46c9fc05043",
     "semantic_hash": ""
   },
   ".vscode/settings.json": {
-    "mtime": 1784667093.470522,
+    "mtime": 1785949251.4963548,
     "ast_hash": "f52e394bca5f0e009bf136ed37d17c92",
     "semantic_hash": ""
   },
   "app.js": {
-    "mtime": 1785526071.247655,
-    "ast_hash": "30947b9f250cb7bdf9fdb471db8d3d40",
+    "mtime": 1788983826.8736928,
+    "ast_hash": "32422a24fbe47471dd294a31d9bc372b",
     "semantic_hash": ""
   },
   "baixa_boletos_ddl.sql": {
-    "mtime": 1785531007.3192232,
-    "ast_hash": "8b412a55c071a3eecc2ee37838f68551",
+    "mtime": 1785949251.507917,
+    "ast_hash": "d093dcbe28fb6f849a165cae267f6fec",
     "semantic_hash": ""
   },
   "config/db/oracle.js": {
@@ -30,13 +30,13 @@
     "semantic_hash": ""
   },
   "controllers/acompanhamentoFinanceiroController.js": {
-    "mtime": 1785519994.3980167,
-    "ast_hash": "9c59f36ebf4c816cab3ed9fd4b389c41",
+    "mtime": 1785949251.50892,
+    "ast_hash": "b7a98d5b60ba1899fa209dc6943df10c",
     "semantic_hash": ""
   },
   "controllers/acompanhamentoNotasController.js": {
-    "mtime": 1785444251.6410928,
-    "ast_hash": "1332ed48181ff8dc918477031c232d99",
+    "mtime": 1785949251.510916,
+    "ast_hash": "3e488f2ea9594fd3ebfaa84670995d69",
     "semantic_hash": ""
   },
   "controllers/authController.js": {
@@ -45,8 +45,8 @@
     "semantic_hash": ""
   },
   "controllers/baixaBoletosController.js": {
-    "mtime": 1785596018.2578783,
-    "ast_hash": "aaac44861143cd30a05ce84c7dd23f9c",
+    "mtime": 1785949251.5119195,
+    "ast_hash": "e2391820d57e848c431a7c8fff23a72a",
     "semantic_hash": ""
   },
   "controllers/calculadoraCustoController.js": {
@@ -60,7 +60,7 @@
     "semantic_hash": ""
   },
   "controllers/consultaController.js": {
-    "mtime": 1784667093.47804,
+    "mtime": 1785949251.5139167,
     "ast_hash": "08fcd3db55635efc4d54eed705e17067",
     "semantic_hash": ""
   },
@@ -85,8 +85,8 @@
     "semantic_hash": ""
   },
   "controllers/faturamentoController.js": {
-    "mtime": 1785505396.2184222,
-    "ast_hash": "8b0eb736a9669289e51da7322077542d",
+    "mtime": 1787680742.3359857,
+    "ast_hash": "c9b518b4b69a561c908e4b507bfb83f4",
     "semantic_hash": ""
   },
   "controllers/homeController.js": {
@@ -95,18 +95,18 @@
     "semantic_hash": ""
   },
   "controllers/orcamentoOCRController.js": {
-    "mtime": 1784667093.480036,
+    "mtime": 1785949251.5174675,
     "ast_hash": "da0aefb398e565faf50df88f9a109295",
     "semantic_hash": ""
   },
   "controllers/pdvController.js": {
-    "mtime": 1784667093.4820378,
-    "ast_hash": "c87b064742db713a6ae1802aabb859c8",
+    "mtime": 1785949251.5184782,
+    "ast_hash": "cd57388302331139ff0c96042dd4982c",
     "semantic_hash": ""
   },
   "controllers/pedidos/pedidoComprasController.js": {
-    "mtime": 1784667093.4850383,
-    "ast_hash": "bba38d9ee3762c9d26f1f1ea2013ece6",
+    "mtime": 1787685879.1923704,
+    "ast_hash": "512372b40b8f0dfc9a02b8919f32989b",
     "semantic_hash": ""
   },
   "controllers/produtoController.js": {
@@ -115,17 +115,17 @@
     "semantic_hash": ""
   },
   "controllers/requisicoes/requisicoesController.js": {
-    "mtime": 1784725381.8210487,
-    "ast_hash": "13f79293d360b83260f7dd114425037d",
+    "mtime": 1785949251.5224774,
+    "ast_hash": "64315b27580f73942a4d939f85da851f",
     "semantic_hash": ""
   },
   "controllers/transferencias/analiseTransferenciasController.js": {
-    "mtime": 1765996156.9474082,
-    "ast_hash": "f78cb68d85519b516d13161eb45f818a",
+    "mtime": 1787692114.5868342,
+    "ast_hash": "895fab25fde73696650192dde2fb48f4",
     "semantic_hash": ""
   },
   "controllers/transferencias/transferenciasController.js": {
-    "mtime": 1767634539.5232618,
+    "mtime": 1785949251.525478,
     "ast_hash": "d2883aec118ca1a7d89781f07a3218d1",
     "semantic_hash": ""
   },
@@ -135,18 +135,18 @@
     "semantic_hash": ""
   },
   "data/metas.json": {
-    "mtime": 1785416874.0219128,
-    "ast_hash": "8a80554c91d9fca8acb82f023de02f11",
+    "mtime": 1785949251.5274744,
+    "ast_hash": "c443b04d0fc26b0a5a4573a78e0082a1",
     "semantic_hash": ""
   },
   "middleware/authMiddleware.js": {
-    "mtime": 1784667093.4990387,
+    "mtime": 1785949251.5597062,
     "ast_hash": "a7f3101acc04ca324932d91030f7e26a",
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1779739750.6072187,
-    "ast_hash": "7247e73dcfbdaaafa46f509644b7e12c",
+    "mtime": 1787681746.775904,
+    "ast_hash": "c2cd6ba4b71b7542b02aaa37028a883c",
     "semantic_hash": ""
   },
   "public/js/create_user.js": {
@@ -155,28 +155,28 @@
     "semantic_hash": ""
   },
   "public/js/pdv/pos.js": {
-    "mtime": 1784667093.5150478,
+    "mtime": 1785949251.569705,
     "ast_hash": "3bc6b218ebae1ca6e0bc01951d6bb0f0",
     "semantic_hash": ""
   },
   "public/js/pedidos/scriptPedidos.js": {
-    "mtime": 1784667093.5190477,
+    "mtime": 1785949251.5707035,
     "ast_hash": "47451b4b736317f6b4926926806335b9",
     "semantic_hash": ""
   },
   "public/js/requisicoes/detalhe.js": {
-    "mtime": 1784725415.6236782,
-    "ast_hash": "f2035f7d9da7f85ddaad0d2ff44760a6",
+    "mtime": 1785949251.5727043,
+    "ast_hash": "732914c1cad6bba63955f63880830665",
     "semantic_hash": ""
   },
   "public/js/requisicoes/lista.js": {
-    "mtime": 1784668570.7231388,
-    "ast_hash": "ea5b42790658ba9b77d8c0d90a0b5951",
+    "mtime": 1785949251.5737045,
+    "ast_hash": "1d2af991cd69013b7faefec89399a0c4",
     "semantic_hash": ""
   },
   "public/js/requisicoes/nova.js": {
-    "mtime": 1784721657.5552611,
-    "ast_hash": "1e4cb0a3a34481a41f484554a80a0351",
+    "mtime": 1785949251.574705,
+    "ast_hash": "6cf0751fae68913b8f2b9cfed25e472f",
     "semantic_hash": ""
   },
   "public/js/script.js": {
@@ -200,38 +200,38 @@
     "semantic_hash": ""
   },
   "public/js/transferencias/scriptAnaliseTransferencias.js": {
-    "mtime": 1765996264.645227,
+    "mtime": 1785949251.575707,
     "ast_hash": "9e073f87d7b9a97474f3c3e58fba496a",
     "semantic_hash": ""
   },
   "public/js/transferencias/scriptTransferencias.js": {
-    "mtime": 1767634482.5523522,
+    "mtime": 1785949251.5767093,
     "ast_hash": "f7e2a71bcda8a0cf35b47db4fe6bd1de",
     "semantic_hash": ""
   },
   "python/ocr_boleto.py": {
-    "mtime": 1785530872.7007563,
-    "ast_hash": "d7c5122c88f2656ac8f6dce8396fbb47",
+    "mtime": 1787253851.8169181,
+    "ast_hash": "165d6d898199817ccbd4343b6d9df15f",
     "semantic_hash": ""
   },
   "python/ocr_processor.py": {
-    "mtime": 1784667093.530798,
+    "mtime": 1785949251.5797062,
     "ast_hash": "3527294266be84d91c833e227c03915e",
     "semantic_hash": ""
   },
   "routes/acompanhamentoFinanceiroRoutes.js": {
-    "mtime": 1785519999.8151498,
-    "ast_hash": "a34b73f426d8493c4474351f7dd35b26",
+    "mtime": 1787690123.1191044,
+    "ast_hash": "15c6ac7c4b3fd179ee4df24d633f8deb",
     "semantic_hash": ""
   },
   "routes/acompanhamentoNotasLiteRoutes.js": {
-    "mtime": 1785443798.4172835,
-    "ast_hash": "82aad9464b0c1b72ae963151e264e3f7",
+    "mtime": 1785949251.5857081,
+    "ast_hash": "d9273c3ac8ce767d82c7dc68890f4018",
     "semantic_hash": ""
   },
   "routes/acompanhamentoNotasRoutes.js": {
-    "mtime": 1785444659.225263,
-    "ast_hash": "a7348a364c8571847a9fd504819d8334",
+    "mtime": 1787690124.064559,
+    "ast_hash": "6943b4b334ff3b0ed767f1f376b8e2b6",
     "semantic_hash": ""
   },
   "routes/authRoutes.js": {
@@ -240,8 +240,8 @@
     "semantic_hash": ""
   },
   "routes/baixaBoletosRoutes.js": {
-    "mtime": 1785530996.6200426,
-    "ast_hash": "d79e97b62ba8248c393e9a62e833e8bd",
+    "mtime": 1787690125.1151364,
+    "ast_hash": "bf2b0ccf7ff93afcf5fde7d6ca7c360d",
     "semantic_hash": ""
   },
   "routes/calculadoraCustoRoutes.js": {
@@ -275,8 +275,8 @@
     "semantic_hash": ""
   },
   "routes/faturamentoRoutes.js": {
-    "mtime": 1785416860.9011512,
-    "ast_hash": "dc3b93cada8826bc81a6e4110c7da9ea",
+    "mtime": 1787680307.2989395,
+    "ast_hash": "d1266a685d3958045c92e0ff06bb5fe8",
     "semantic_hash": ""
   },
   "routes/homeRoutes.js": {
@@ -285,17 +285,17 @@
     "semantic_hash": ""
   },
   "routes/orcamentoOCR.js": {
-    "mtime": 1784667093.5377963,
+    "mtime": 1785949251.590707,
     "ast_hash": "39843b09c5f09641135b29abb0ec618f",
     "semantic_hash": ""
   },
   "routes/pdvRoutes.js": {
-    "mtime": 1784667093.5397904,
-    "ast_hash": "855e65fb0a8e39da081a9fb378d0e83e",
+    "mtime": 1785949251.5917082,
+    "ast_hash": "a12bc937499058161a8bc0f5d255025a",
     "semantic_hash": ""
   },
   "routes/pedidos/pedidoComprasRoutes.js": {
-    "mtime": 1784667093.5447922,
+    "mtime": 1785949251.5927038,
     "ast_hash": "ce414e293eb503bf6b8aeb58a4293d2e",
     "semantic_hash": ""
   },
@@ -305,38 +305,38 @@
     "semantic_hash": ""
   },
   "routes/requisicoes/requisicoesRoutes.js": {
-    "mtime": 1784722292.5938919,
-    "ast_hash": "6e96e4f2200f60f564e5eafee6b28140",
+    "mtime": 1785949251.593707,
+    "ast_hash": "3b7eb5a17a0a37e86c7be1cfa5039bb3",
     "semantic_hash": ""
   },
   "routes/transferencias/analiseTransferenciasRoutes.js": {
-    "mtime": 1765996163.0476596,
-    "ast_hash": "b1b5f32b3fc57c549323be553fe044e3",
+    "mtime": 1787686538.9812746,
+    "ast_hash": "17693f463b1e3ce02bde73ac01617e44",
     "semantic_hash": ""
   },
   "routes/transferencias/transferenciasRoutes.js": {
-    "mtime": 1767633729.9284441,
+    "mtime": 1785949251.59671,
     "ast_hash": "6fa1d5f585206edbf4144b6bd0a82948",
     "semantic_hash": ""
   },
   "scratch/gen_teste_boleto.py": {
-    "mtime": 1785526283.7840335,
-    "ast_hash": "642612ffd70fa0bc40f5e7b1aa380d31",
+    "mtime": 1785949251.5997205,
+    "ast_hash": "dc9e4f6de408a1635b74031d14215f7c",
     "semantic_hash": ""
   },
   "scratch/gen_teste_pix.py": {
-    "mtime": 1785530754.3620758,
-    "ast_hash": "9a9ffa4cdbea1c9a78fd19e7609f3387",
+    "mtime": 1785949251.600719,
+    "ast_hash": "7e153c795566a9fabcb31c7bf6d80ed5",
     "semantic_hash": ""
   },
   "scratch/run_ddl.js": {
-    "mtime": 1785596099.900971,
-    "ast_hash": "bfa393ded37430c31034c3cee69897e3",
+    "mtime": 1785949251.6027193,
+    "ast_hash": "2e0de8f664625ea1d807763e51cedcec",
     "semantic_hash": ""
   },
   "scratch/test_fin.js": {
-    "mtime": 1785445135.9309845,
-    "ast_hash": "c12985e6327d9fcc4563bdd5e5747f3b",
+    "mtime": 1785949251.6037169,
+    "ast_hash": "6847cf19dc4d4a07f9c2f5f7a1dee07f",
     "semantic_hash": ""
   },
   "views/ControlCompras/CompilerPySIEG.py": {
@@ -345,43 +345,43 @@
     "semantic_hash": ""
   },
   "views/ControlCompras/home.ejs": {
-    "mtime": 1744310066.2175975,
-    "ast_hash": "1e90311720a2443d839ca9d97bcaa49c",
+    "mtime": 1787253851.825506,
+    "ast_hash": "332ea9e6d9c3f09bebdfa7e4fe4422eb",
     "semantic_hash": ""
   },
   "views/ControlCompras/step1_compras.ejs": {
-    "mtime": 1746456829.6583972,
-    "ast_hash": "58cf6936451822a2a7c9a5fcdd3118f9",
+    "mtime": 1787253851.8265061,
+    "ast_hash": "5317f3e147693610478f2b5f3a8f059c",
     "semantic_hash": ""
   },
   "views/ControlCompras/step2_compras.ejs": {
-    "mtime": 1746456773.158362,
-    "ast_hash": "3e80b9b992e4776c14424adfee9fd160",
+    "mtime": 1787253851.8275049,
+    "ast_hash": "a1cacd64fea38a1b0f9c7189fd654f38",
     "semantic_hash": ""
   },
   "views/ControlCompras/step3_compras.ejs": {
-    "mtime": 1746457355.0864413,
-    "ast_hash": "4be41e4d116640a0dc7702ab218a73d6",
+    "mtime": 1787253851.8285072,
+    "ast_hash": "146d8a50f133afa9abf853261e75d5d6",
     "semantic_hash": ""
   },
   "views/ControlCompras/step4_compras.ejs": {
-    "mtime": 1746466953.2447789,
-    "ast_hash": "4811d5625ff970d500df39ebe3463bd6",
+    "mtime": 1787253851.8285072,
+    "ast_hash": "dd3f7d013f90cd2c6dc3e9ad3c6dc2a4",
     "semantic_hash": ""
   },
   "views/ControlCompras/step5_compras.ejs": {
-    "mtime": 1746471682.2625253,
-    "ast_hash": "45128c400e87e3373f1a7c0a7fbf1f24",
+    "mtime": 1787253851.829728,
+    "ast_hash": "0bc5c7234cb7927d5ee385f6f8cc8c7d",
     "semantic_hash": ""
   },
   "views/analise-transferencias/index.ejs": {
-    "mtime": 1765996215.5273404,
-    "ast_hash": "eebe2fc5c0fe33ec79d2418c53f1a535",
+    "mtime": 1787692136.1221595,
+    "ast_hash": "9283f3aa6baefdee82a8ac2f8fdf6b27",
     "semantic_hash": ""
   },
   "views/calculadoraCusto/index.ejs": {
-    "mtime": 1765290960.9949787,
-    "ast_hash": "27b067d96a85318dd84436e6d0f808b5",
+    "mtime": 1787253851.836736,
+    "ast_hash": "64efa5962284f592e17158a68e3233c0",
     "semantic_hash": ""
   },
   "views/calculadoraCusto/layout.ejs": {
@@ -390,23 +390,23 @@
     "semantic_hash": ""
   },
   "views/coletor.ejs": {
-    "mtime": 1764782342.1011136,
-    "ast_hash": "ac7f8f243bfdbe2bedefd5eb06e0c659",
+    "mtime": 1787253851.8382447,
+    "ast_hash": "3a74ad3b7922d81838c083f5d3402be2",
     "semantic_hash": ""
   },
   "views/coletorDev.ejs": {
-    "mtime": 1741437659.1603727,
-    "ast_hash": "a23f27fd9db6b18b6fbc95eded31a46a",
+    "mtime": 1787253851.8392546,
+    "ast_hash": "cf15efb9f0877180a17cd01c23628fe1",
     "semantic_hash": ""
   },
   "views/consultaPendenciaFornecedor.ejs": {
-    "mtime": 1741437659.7670922,
-    "ast_hash": "614a707791fb55c0691df82153d86476",
+    "mtime": 1787253851.8402565,
+    "ast_hash": "5028167ed6bcf7876764adbb12c7e3ad",
     "semantic_hash": ""
   },
   "views/consultaProdutos/index.ejs": {
-    "mtime": 1784667093.644164,
-    "ast_hash": "e2e09ba06b359818d0268a08b3eb1849",
+    "mtime": 1787253851.841254,
+    "ast_hash": "f4b6a29acc2c98080bd9918bf3254044",
     "semantic_hash": ""
   },
   "views/consultaProdutos/layout.ejs": {
@@ -420,48 +420,48 @@
     "semantic_hash": ""
   },
   "views/controleCartao/novo.ejs": {
-    "mtime": 1765290951.8952265,
-    "ast_hash": "26c4968de82a4bd53fbd38c9dfb1dff8",
+    "mtime": 1787253851.8422532,
+    "ast_hash": "f94415d845fc97bca3a9b6055d9e58c8",
     "semantic_hash": ""
   },
   "views/controleCartao/pendentes.ejs": {
-    "mtime": 1764196214.7724254,
-    "ast_hash": "ad3b816f0a73c34b0baf2ad3262ecdaa",
+    "mtime": 1787253851.8432536,
+    "ast_hash": "97d507fe7df32f2e70071b6b6f771185",
     "semantic_hash": ""
   },
   "views/historicoPendenciaFornecedor.ejs": {
-    "mtime": 1764196214.7764323,
-    "ast_hash": "03fcef35675eee6faf60feb1ccab2ec9",
+    "mtime": 1787253851.8537865,
+    "ast_hash": "678390a5cd0fb95d56299acb517a3e83",
     "semantic_hash": ""
   },
   "views/importador.ejs": {
-    "mtime": 1764678461.6406908,
-    "ast_hash": "e45ab6d0c0584880247e8a4d825c4748",
+    "mtime": 1787253851.8547819,
+    "ast_hash": "d5d9896cb92d492278415ef4effb4d85",
     "semantic_hash": ""
   },
   "views/layouts/main.ejs": {
-    "mtime": 1764196214.7774346,
-    "ast_hash": "02a131f6880041d5ac2c0579db017873",
+    "mtime": 1787253851.8557868,
+    "ast_hash": "822089bedb59d8c08af06a46044e3967",
     "semantic_hash": ""
   },
   "views/login.ejs": {
-    "mtime": 1784667093.6491656,
-    "ast_hash": "87d307d10bb613066217d4b7af536948",
+    "mtime": 1787253851.8567846,
+    "ast_hash": "4d6b17339e5f62e26539ec54b5b026ed",
     "semantic_hash": ""
   },
   "views/menu.backup-20260731.ejs": {
-    "mtime": 1785507965.1231043,
-    "ast_hash": "38d7a9dc17d74795d02db1a81d3bd38f",
+    "mtime": 1787253851.8593085,
+    "ast_hash": "c64a46de90db3511c1fa6df124a768a0",
     "semantic_hash": ""
   },
   "views/menu.ejs": {
-    "mtime": 1785530356.7105558,
-    "ast_hash": "730f53cff9f35ef369f013443756183d",
+    "mtime": 1787253851.860307,
+    "ast_hash": "38f6930d6dd76175059ab28f5f17c4e3",
     "semantic_hash": ""
   },
   "views/orcamento-ocr/index.ejs": {
-    "mtime": 1784667093.659175,
-    "ast_hash": "e2119194009d7db3855243b6c8fd57a0",
+    "mtime": 1787253851.862308,
+    "ast_hash": "1bc8c4f75aa146a4f28980dccd71b1c4",
     "semantic_hash": ""
   },
   "views/partials/header.ejs": {
@@ -470,7 +470,7 @@
     "semantic_hash": ""
   },
   "views/partials/sidebar.ejs": {
-    "mtime": 1784667093.669205,
+    "mtime": 1785949251.6472416,
     "ast_hash": "f0f54bfad654e47912b88ae8345cb425",
     "semantic_hash": ""
   },
@@ -480,118 +480,118 @@
     "semantic_hash": ""
   },
   "views/pdv/login.ejs": {
-    "mtime": 1784667093.6721988,
-    "ast_hash": "fdfd50873a7c4a190d3f1a4239066750",
+    "mtime": 1787253851.862308,
+    "ast_hash": "80952e3234cf472c17822a7c9d17f6ec",
     "semantic_hash": ""
   },
   "views/pdv/manager_dashboard.ejs": {
-    "mtime": 1785787016.3611598,
+    "mtime": 1785949251.6502426,
     "ast_hash": "b2a6d08e8beb0d330c3c379449d23938",
     "semantic_hash": ""
   },
   "views/pdv/my_orders.ejs": {
-    "mtime": 1785787027.5944452,
+    "mtime": 1785949251.6512432,
     "ast_hash": "63798efac928fedece6e194581e594c8",
     "semantic_hash": ""
   },
   "views/pdv/new_order.ejs": {
-    "mtime": 1785787041.8819911,
+    "mtime": 1785949251.6525712,
     "ast_hash": "9c7c0dc67478aad2fa461641044c6d66",
     "semantic_hash": ""
   },
   "views/pdv/partials/footer.ejs": {
-    "mtime": 1784667093.686731,
+    "mtime": 1785949251.6540844,
     "ast_hash": "d839d63aacce7fca4cd2a7ac3b0752b2",
     "semantic_hash": ""
   },
   "views/pdv/partials/header.ejs": {
-    "mtime": 1785788078.4036498,
-    "ast_hash": "94641b46b30d38d656d297a9f0dfb30b",
+    "mtime": 1787253851.8633118,
+    "ast_hash": "99976618e367558a86d74a9776a1f498",
     "semantic_hash": ""
   },
   "views/pdv/sales_dashboard.ejs": {
-    "mtime": 1785787029.1492674,
+    "mtime": 1785949251.6560836,
     "ast_hash": "b463fe750346fb6519785c7d45a9d5a8",
     "semantic_hash": ""
   },
   "views/pedidos/fazerPedidos.ejs": {
-    "mtime": 1784667093.6987264,
-    "ast_hash": "8bf2257671b8c0ac8ada56f34a4c7e24",
+    "mtime": 1787253851.8643084,
+    "ast_hash": "0dfd361bb2c923b62c0147d38a37ca35",
     "semantic_hash": ""
   },
   "views/pedidos/finalizarPedidos.ejs": {
-    "mtime": 1784667093.7017276,
-    "ast_hash": "bcec46b60d2cc92c11e7b0632827a21d",
+    "mtime": 1787253851.8663101,
+    "ast_hash": "86e3ae6cf73febb2cde15621e23fe869",
     "semantic_hash": ""
   },
   "views/pedidos/listaPedidos.ejs": {
-    "mtime": 1784667093.7087271,
-    "ast_hash": "a4348877a9d9d82c5ea95e02ac8f7459",
+    "mtime": 1787253851.867308,
+    "ast_hash": "3cb37c6e3ff35cab491fdd4d88fc48bf",
     "semantic_hash": ""
   },
   "views/pedidos/painelPedidos.ejs": {
-    "mtime": 1784667093.710733,
-    "ast_hash": "b19b8aa106e7e7d39d9d902177118e76",
+    "mtime": 1787253851.8688247,
+    "ast_hash": "ab2768d1942401ae8c88f0bc3d88d9d9",
     "semantic_hash": ""
   },
   "views/pedidos/pedidoCompras.ejs": {
-    "mtime": 1784667093.715722,
-    "ast_hash": "6c279b25bdc873130ef1a6c4db095241",
+    "mtime": 1787253851.869835,
+    "ast_hash": "1842ba6c9799c0f6217df646f2796708",
     "semantic_hash": ""
   },
   "views/pedidos/pedidoFinalizados.ejs": {
-    "mtime": 1784667093.7187355,
-    "ast_hash": "abc3b9aece32efd19ef55e04c1af891a",
+    "mtime": 1787253851.8718452,
+    "ast_hash": "86857ba773590943034d5e92a9b7db5c",
     "semantic_hash": ""
   },
   "views/pendenciaFornecedores.ejs": {
-    "mtime": 1741617965.520974,
-    "ast_hash": "18bae658d1cd9dcb997ce65eb27b1de8",
+    "mtime": 1787253851.8728418,
+    "ast_hash": "0c49f08e1343dbeed58616447ce73d07",
     "semantic_hash": ""
   },
   "views/requisicoes/detalhe.ejs": {
-    "mtime": 1784721748.3418064,
-    "ast_hash": "fb65dc43f679a1b3c16627fe611b82e3",
+    "mtime": 1787253851.8768425,
+    "ast_hash": "63e6d9c994337233b2aa57df984fa10a",
     "semantic_hash": ""
   },
   "views/requisicoes/index.ejs": {
-    "mtime": 1784721724.774019,
-    "ast_hash": "a4ce960b48b380eed5cfd2166925168b",
+    "mtime": 1787253851.8793745,
+    "ast_hash": "6d0090186e512b999550c3a67ecbc3a6",
     "semantic_hash": ""
   },
   "views/requisicoes/nova.ejs": {
-    "mtime": 1784721709.3738122,
-    "ast_hash": "aee4c4cb41f39d20618b2951dfa96c1d",
+    "mtime": 1787253851.8823745,
+    "ast_hash": "7a6bb153831f6e82ea051eb09c93ffa5",
     "semantic_hash": ""
   },
   "views/requisicoes/sem-acesso.ejs": {
-    "mtime": 1784668690.7895813,
-    "ast_hash": "84edec7c382405fb4bb7b13d21cf6c66",
+    "mtime": 1787253851.888381,
+    "ast_hash": "30cf548e6feebd1a906be1968116ae8b",
     "semantic_hash": ""
   },
   "views/requisicoes/separacao.ejs": {
-    "mtime": 1784721735.7780874,
-    "ast_hash": "16f173aae0057ba94b08b5ca499fe12f",
+    "mtime": 1787253851.8919141,
+    "ast_hash": "b9bbecbecc91f19741da31eff6c35d30",
     "semantic_hash": ""
   },
   "views/transferencias/index.ejs": {
-    "mtime": 1765290933.7683852,
-    "ast_hash": "98aae84ca838e588a69741045840c7e4",
+    "mtime": 1787253851.8949242,
+    "ast_hash": "1aa4f56232e0f2ce697ec891b77fe268",
     "semantic_hash": ""
   },
   "ESTRUTURA.md": {
-    "mtime": 1785775409.6578753,
-    "ast_hash": "a26a54a95040ff50b6ff7eda9f8ccd32",
+    "mtime": 1787692160.5412176,
+    "ast_hash": "78320c1b6bda48c72945c23379837a1a",
     "semantic_hash": ""
   },
   "RESUMO.md": {
-    "mtime": 1784667093.473512,
+    "mtime": 1785949251.504917,
     "ast_hash": "e3c1c2de9bc22afe4141c160ddd5b515",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
-    "mtime": 1785416879.2441502,
-    "ast_hash": "1426a6455f6bae210c117350a676bd24",
+    "mtime": 1787253851.7733326,
+    "ast_hash": "c67c2a1667127f3384632b5a7463cd69",
     "semantic_hash": ""
   },
   "index.html": {
@@ -600,57 +600,57 @@
     "semantic_hash": ""
   },
   "python/requirements.txt": {
-    "mtime": 1785525962.4926856,
-    "ast_hash": "520904c4102124e4a54b4f9eb374ae69",
+    "mtime": 1785949251.5837111,
+    "ast_hash": "6431887507784401dc8f5b6bedebd91c",
     "semantic_hash": ""
   },
   "views/acompanhamentoFinanceiro/index.html": {
-    "mtime": 1785788054.2612453,
-    "ast_hash": "15d01e5858438b184cccbdc73976605e",
+    "mtime": 1787253851.8307383,
+    "ast_hash": "9d98d8ccfaf464b032caa41d5277b39a",
     "semantic_hash": ""
   },
   "views/acompanhamentoNotas/index.html": {
-    "mtime": 1785787970.830333,
-    "ast_hash": "212fe97b85984e7082dd522b73b572ba",
+    "mtime": 1787253851.8317368,
+    "ast_hash": "4021728ae994e9e7fcee5887a373aae2",
     "semantic_hash": ""
   },
   "views/acompanhamentoNotas/indexLite.html": {
-    "mtime": 1785787997.9205203,
-    "ast_hash": "5e7c8baf97c1df42a737abc0a06d5973",
+    "mtime": 1787253851.833735,
+    "ast_hash": "8ad74be17c3cc339c74f121d846993d6",
     "semantic_hash": ""
   },
   "views/baixaBoletos/index.html": {
-    "mtime": 1785788054.6983566,
-    "ast_hash": "f1207fd2afa67c4cb37c63b6fb896346",
+    "mtime": 1787253851.836736,
+    "ast_hash": "e9561a78fef0db6dd9dcbe363644bfff",
     "semantic_hash": ""
   },
   "views/faturamento/index.html": {
-    "mtime": 1785788077.9601004,
-    "ast_hash": "ef425036da2c7af06f1c87c1fbb5b9a2",
+    "mtime": 1787685040.2639773,
+    "ast_hash": "8bb11d2d64a8ffd8828f7561df3fd3af",
     "semantic_hash": ""
   },
   "views/faturamento/painel.html": {
-    "mtime": 1785788025.4493997,
-    "ast_hash": "4ca8acebb3f51c81c856db7b15333894",
+    "mtime": 1787253851.8472538,
+    "ast_hash": "5a85e6f279274e8c04e89fff200cabc0",
     "semantic_hash": ""
   },
   "views/faturamento/vendedor.html": {
-    "mtime": 1785788078.1858222,
-    "ast_hash": "7505ac0d431daa0235b8699c765eedf2",
+    "mtime": 1787253851.8487616,
+    "ast_hash": "f4c76551d34847423a2f7911070779a9",
     "semantic_hash": ""
   },
   "scratch/teste_boleto.pdf": {
-    "mtime": 1785526300.6277504,
+    "mtime": 1785949251.605714,
     "ast_hash": "77426769b51c57a4c42d395a43ca986c",
     "semantic_hash": ""
   },
   "scratch/teste_boleto_scan.pdf": {
-    "mtime": 1785526357.3550186,
+    "mtime": 1785949251.6132243,
     "ast_hash": "702baa69700abb34e9fbbf5410339516",
     "semantic_hash": ""
   },
   "uploads/boletos/1785529134713_file.pdf": {
-    "mtime": 1785529134.7173817,
+    "mtime": 1785949175.8898711,
     "ast_hash": "badd959491bbdec16c32323888461f1d",
     "semantic_hash": ""
   },
@@ -670,83 +670,693 @@
     "semantic_hash": ""
   },
   "scratch/teste_pix.png": {
-    "mtime": 1785530770.1403334,
+    "mtime": 1785949251.6152327,
     "ast_hash": "4480aaea12ca5c644b0e435e8282daf8",
     "semantic_hash": ""
   },
   "uploads/boletos/1785531172681_teste_pix.png": {
-    "mtime": 1785531172.6903415,
+    "mtime": 1785949175.8918748,
     "ast_hash": "4480aaea12ca5c644b0e435e8282daf8",
     "semantic_hash": ""
   },
   "uploads/boletos/1785531335244_teste_pix.png": {
-    "mtime": 1785531335.2510455,
+    "mtime": 1785949175.8928733,
     "ast_hash": "4480aaea12ca5c644b0e435e8282daf8",
     "semantic_hash": ""
   },
   "uploads/imagens/1779802183412_WhatsApp_Image_2026-05-14_at_16.34.39_2_.jpeg": {
-    "mtime": 1784667093.55179,
+    "mtime": 1785949176.0046303,
     "ast_hash": "45e58bf3a8bb3ac3245cc4f32160baa6",
     "semantic_hash": ""
   },
   "uploads/imagens/1779804075869_WhatsApp_Image_2026-05-14_at_16.34.39_2_.jpeg": {
-    "mtime": 1784667093.558791,
+    "mtime": 1785949176.0076263,
     "ast_hash": "45e58bf3a8bb3ac3245cc4f32160baa6",
     "semantic_hash": ""
   },
   "uploads/imagens/1779805703911_WhatsApp_Image_2026-05-14_at_16.34.39_2_.jpeg": {
-    "mtime": 1784667093.5638063,
+    "mtime": 1785949176.011634,
     "ast_hash": "45e58bf3a8bb3ac3245cc4f32160baa6",
     "semantic_hash": ""
   },
   "uploads/imagens/1779806409826_WhatsApp_Image_2026-05-14_at_16.34.39_2_.jpeg": {
-    "mtime": 1784667093.5688035,
+    "mtime": 1785949176.0146327,
     "ast_hash": "45e58bf3a8bb3ac3245cc4f32160baa6",
     "semantic_hash": ""
   },
   "uploads/imagens/1779808362664_WhatsApp_Image_2026-05-14_at_16.34.39_2_.jpeg": {
-    "mtime": 1784667093.5747986,
+    "mtime": 1785949176.0166273,
     "ast_hash": "45e58bf3a8bb3ac3245cc4f32160baa6",
     "semantic_hash": ""
   },
   "uploads/imagens/1779808664585_WhatsApp_Image_2026-05-26_at_12.15.48.jpeg": {
-    "mtime": 1784667093.5794475,
+    "mtime": 1785949176.02062,
     "ast_hash": "6ee4a06b0d1f99ed99dc18b49cc4e9a4",
     "semantic_hash": ""
   },
   "uploads/imagens/1779815735232_WhatsApp_Image_2026-05-26_at_12.15.48.jpeg": {
-    "mtime": 1784667093.5824413,
+    "mtime": 1785949176.0236163,
     "ast_hash": "6ee4a06b0d1f99ed99dc18b49cc4e9a4",
     "semantic_hash": ""
   },
   "uploads/imagens/1779820970266_WhatsApp_Image_2026-05-26_at_12.15.48.jpeg": {
-    "mtime": 1784667093.5864396,
+    "mtime": 1785949176.0256264,
     "ast_hash": "6ee4a06b0d1f99ed99dc18b49cc4e9a4",
     "semantic_hash": ""
   },
   "uploads/imagens/1779994060937_WhatsApp_Image_2026-05-26_at_12.15.48.jpeg": {
-    "mtime": 1784667093.5901656,
+    "mtime": 1785949176.0286174,
     "ast_hash": "6ee4a06b0d1f99ed99dc18b49cc4e9a4",
     "semantic_hash": ""
   },
   "uploads/imagens/1780083394245_WhatsApp_Image_2026-05-26_at_12.15.48_1_.jpeg": {
-    "mtime": 1784667093.5941644,
+    "mtime": 1785949176.0316164,
     "ast_hash": "6ee4a06b0d1f99ed99dc18b49cc4e9a4",
     "semantic_hash": ""
   },
   "uploads/imagens/1780085410624_WhatsApp_Image_2026-05-29_at_16.35.16.jpeg": {
-    "mtime": 1784667093.5961678,
+    "mtime": 1785949176.0336187,
     "ast_hash": "e739b4107dae717a319031146b898eb5",
     "semantic_hash": ""
   },
   "uploads/imagens/temp_pad_1779820970266_WhatsApp_Image_2026-05-26_at_12.15.48.jpeg": {
-    "mtime": 1784667093.5991642,
+    "mtime": 1785949176.0376184,
     "ast_hash": "1eaebb55c7b073b83d1cdb46ecea3f3a",
     "semantic_hash": ""
   },
   "uploads/imagens/temp_pad_1779994060937_WhatsApp_Image_2026-05-26_at_12.15.48.jpeg": {
-    "mtime": 1784667093.6031668,
+    "mtime": 1785949176.0396316,
     "ast_hash": "1eaebb55c7b073b83d1cdb46ecea3f3a",
+    "semantic_hash": ""
+  },
+  "baixa_boletos_ddl_telas_permissoes.sql": {
+    "mtime": 1787253851.7632382,
+    "ast_hash": "09659b6dfcd922df1bd428a348ff75e0",
+    "semantic_hash": ""
+  },
+  "config/menuCatalog.js": {
+    "mtime": 1788983828.7048855,
+    "ast_hash": "8fdb73c4c92a677cff82f1dd5613dad1",
+    "semantic_hash": ""
+  },
+  "config/screenPermissions.js": {
+    "mtime": 1788983830.556616,
+    "ast_hash": "749a374a811956c5c5c61ab01d6362b9",
+    "semantic_hash": ""
+  },
+  "controllers/comprasMarcasController.js": {
+    "mtime": 1787681240.1294942,
+    "ast_hash": "629dc9a5cdd88a2972dc2ff5e3405593",
+    "semantic_hash": ""
+  },
+  "controllers/dreController.js": {
+    "mtime": 1788987217.1825502,
+    "ast_hash": "31c5126c181b57d6f029ef1ea6748060",
+    "semantic_hash": ""
+  },
+  "controllers/entradaSaidaController.js": {
+    "mtime": 1787253851.7672336,
+    "ast_hash": "c86aca42a36f263f34e36c902c6ede16",
+    "semantic_hash": ""
+  },
+  "controllers/gerenciamentoCategoriasController.js": {
+    "mtime": 1787253851.7693298,
+    "ast_hash": "4c49669c9244f4833b49639eacc53e8d",
+    "semantic_hash": ""
+  },
+  "controllers/gerenciamentoUsuariosController.js": {
+    "mtime": 1787690790.721356,
+    "ast_hash": "a1c504a1159d7a5ab43a920ba00f7184",
+    "semantic_hash": ""
+  },
+  "controllers/markupController.js": {
+    "mtime": 1787253851.7713306,
+    "ast_hash": "452ab3ff913724b54815aebbcaeb9526",
+    "semantic_hash": ""
+  },
+  "controllers/receitaDespesaController.js": {
+    "mtime": 1787253851.7723267,
+    "ast_hash": "f40082693d83164c4b9a0c409e242956",
+    "semantic_hash": ""
+  },
+  "menu_categorias_ddl.sql": {
+    "mtime": 1787253851.8129208,
+    "ast_hash": "e093d721f32cc84ccc8eaf25ae1f9aa4",
+    "semantic_hash": ""
+  },
+  "menu_categorias_visibilidade_ddl.sql": {
+    "mtime": 1787253851.8139162,
+    "ast_hash": "694891f717f4c8131eb717df775fcbf2",
+    "semantic_hash": ""
+  },
+  "public/js/analise-transferencias-modern.js": {
+    "mtime": 1787692159.5872965,
+    "ast_hash": "2970902cbd9d47496fc681f63d72bcba",
+    "semantic_hash": ""
+  },
+  "public/js/compras-marcas.js": {
+    "mtime": 1787681351.8164852,
+    "ast_hash": "8df4c8b859e30868d354155e21c48c44",
+    "semantic_hash": ""
+  },
+  "public/js/dre-resumo.js": {
+    "mtime": 1788986926.9978313,
+    "ast_hash": "4ee90bdb6eeafc44fe053b9656845d44",
+    "semantic_hash": ""
+  },
+  "public/js/faturamento-marcas.js": {
+    "mtime": 1787680801.6511996,
+    "ast_hash": "9486315af6418723dbb7f07469f66466",
+    "semantic_hash": ""
+  },
+  "public/js/report-loading.js": {
+    "mtime": 1787688706.7782307,
+    "ast_hash": "e547d9bc76f3d43b3360282ca5ac3938",
+    "semantic_hash": ""
+  },
+  "python/parsers/__init__.py": {
+    "mtime": 1785949251.5807068,
+    "ast_hash": "f40d1026d62ac2b1afd91658f7db9955",
+    "semantic_hash": ""
+  },
+  "python/parsers/itau_sispag.py": {
+    "mtime": 1785949251.5827053,
+    "ast_hash": "902e825bca406dd73ad45c9a40b76a25",
+    "semantic_hash": ""
+  },
+  "routes/comprasMarcasRoutes.js": {
+    "mtime": 1787681241.36808,
+    "ast_hash": "61f46997b3b525d016862917ac838984",
+    "semantic_hash": ""
+  },
+  "routes/dreRoutes.js": {
+    "mtime": 1788987217.183626,
+    "ast_hash": "c113c98776c18be42631d74cd0a33aa8",
+    "semantic_hash": ""
+  },
+  "routes/entradaSaidaRoutes.js": {
+    "mtime": 1787253851.8194382,
+    "ast_hash": "8032af2cbdbd9b98f50bd15d9f3bb647",
+    "semantic_hash": ""
+  },
+  "routes/gerenciamentoCategoriasRoutes.js": {
+    "mtime": 1787253851.8194382,
+    "ast_hash": "9e70ec346bdf3b6f8cbb557957aa8e79",
+    "semantic_hash": ""
+  },
+  "routes/gerenciamentoUsuariosRoutes.js": {
+    "mtime": 1787690789.69114,
+    "ast_hash": "7a434fc0df3a896c6a42088ff3d2eccb",
+    "semantic_hash": ""
+  },
+  "routes/markupRoutes.js": {
+    "mtime": 1787253851.8214345,
+    "ast_hash": "134be51e0a38aa8a2c1a0a9568bce4a5",
+    "semantic_hash": ""
+  },
+  "routes/permissoesTelasRoutes.js": {
+    "mtime": 1787690788.6694553,
+    "ast_hash": "ce5865eb57803070ec5c069297869335",
+    "semantic_hash": ""
+  },
+  "routes/receitaDespesaRoutes.js": {
+    "mtime": 1787253851.822437,
+    "ast_hash": "51303b4c8361954fb85594035c96080c",
+    "semantic_hash": ""
+  },
+  "scratch/dre-resumo.test.js": {
+    "mtime": 1788983315.3360982,
+    "ast_hash": "d2fb3ddf250a05bedf635787c48d99d5",
+    "semantic_hash": ""
+  },
+  "scripts/deploy-sftp.ps1": {
+    "mtime": 1787684196.731934,
+    "ast_hash": "5f65dc2b4549750c88a9cfe6c3d9d750",
+    "semantic_hash": ""
+  },
+  "services/blingClient.js": {
+    "mtime": 1787685881.2598383,
+    "ast_hash": "a26a51933a4730debe15028822eb5cf2",
+    "semantic_hash": ""
+  },
+  "views/gerenciamento-categorias/index.ejs": {
+    "mtime": 1787253851.8497746,
+    "ast_hash": "88fa24ac8bab4fc94dadf1a4f4ee6b2b",
+    "semantic_hash": ""
+  },
+  "views/gerenciamento-usuarios/index.ejs": {
+    "mtime": 1787690793.391876,
+    "ast_hash": "0b9292152a0c8c686fc9af41af44fe7b",
+    "semantic_hash": ""
+  },
+  "views/gerenciamento-usuarios/telas.ejs": {
+    "mtime": 1787690791.7677026,
+    "ast_hash": "114cc48262b08f4b89a2f3daa42bbb0d",
+    "semantic_hash": ""
+  },
+  "DEPLOY_SFTP.md": {
+    "mtime": 1787684217.479026,
+    "ast_hash": "63a1996e8eaf37a4915573c3c1a15c42",
+    "semantic_hash": ""
+  },
+  "ESTRUTURA_BANCO.md": {
+    "mtime": 1785949251.501355,
+    "ast_hash": "5802b52ec32e18cb3a667f88e8541cc6",
+    "semantic_hash": ""
+  },
+  "docs/SANKHYA_FINANCEIRO_BAIXA_BOLETOS.md": {
+    "mtime": 1785949251.5291712,
+    "ast_hash": "b27daf593d74f4f65c66d677236ec3e4",
+    "semantic_hash": ""
+  },
+  "docs/tsicta_referencia.md": {
+    "mtime": 1785949251.5301733,
+    "ast_hash": "65aaf6a16c926870d9a9a41f7037c74a",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260810_135640_as_entrada_que_s\u00e3o_as_notas_devem_puxar_tudo_que_e.md": {
+    "mtime": 1787253851.7773294,
+    "ast_hash": "5c3d8c08fa125750bb86933d1c4913e7",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_121329_crie_um_painel_de_administra\u00e7\u00e3o_de_categorias_do_p.md": {
+    "mtime": 1787253851.7788358,
+    "ast_hash": "7d0e097e597b509c373210710f1b1f31",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_122451_e_se_eu_quiser_sumir_com_uma_pagina_mas_n\u00e3o_quero.md": {
+    "mtime": 1787253851.780061,
+    "ast_hash": "cff607e7bb38d2ff0ddb51ea43f6181f",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_123346_s\u00f3_posso_alterar_1_por_vez__n\u00e3o_posso_alterar_mais.md": {
+    "mtime": 1787253851.780061,
+    "ast_hash": "e6ffb16e681092cec31eace89820d1d9",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_124127_relatorio_entrada_x_sa\u00edda_ora_01722_invalid_number.md": {
+    "mtime": 1787253851.7810698,
+    "ast_hash": "945e87fb337f244f287327ed2971969d",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_130451_integrar_notas_fiscais_emitidas_do_bling_ao_relat\u00f3.md": {
+    "mtime": 1787253851.7810698,
+    "ast_hash": "a7e1d66ed751782f2bdbe776352e721d",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_133441_corrigir_autentica\u00e7\u00e3o_e_vincula\u00e7\u00e3o_do_bling_da_sg.md": {
+    "mtime": 1787253851.7830694,
+    "ast_hash": "bbf17ed3b2e7b9dfc804c91f55bba1ed",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_135424_painel_entrada_x_sa\u00edda_n\u00e3o_consulta_nem_mostra_os.md": {
+    "mtime": 1787253851.7830694,
+    "ast_hash": "636c599416dcc0fd91d36a5aacddc3e9",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_141133_adaptar_o_relat\u00f3rio_de_markup_do_pbix_para_a_aplic.md": {
+    "mtime": 1787253851.7840705,
+    "ast_hash": "c138a4d2c1325515f2a24b5114637f7c",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_142001_mostrar_o_valor_de_venda_em_cima_de_cada_barra_do.md": {
+    "mtime": 1787253851.7850766,
+    "ast_hash": "82bea69f83b5e72fad08479861d113e0",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_143543_usar_no_markup_a_f\u00f3rmula_dax_informada_de_percentu.md": {
+    "mtime": 1787253851.7860703,
+    "ast_hash": "7403a6bd5eb1dd79851f0f36fb57987f",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_150626_corrigir_markup_para_rb_markup_dividido_pelo_custo.md": {
+    "mtime": 1787253851.7871666,
+    "ast_hash": "00598bd72ad85a29c55b9619d7af57b9",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_150659_o_relat\u00f3rio_de_markup_est\u00e1_considerando_devolu\u00e7\u00f5es.md": {
+    "mtime": 1787253851.7883344,
+    "ast_hash": "7d3bd0b876a5905e801ec0c507f3e6b3",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_151817_para_produtos_sem_pre\u00e7o_de_custo_considerar_metade.md": {
+    "mtime": 1787253851.7883344,
+    "ast_hash": "e4971944270c183325fdd42ed16ef062",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_152807_relat\u00f3rio_entrada_x_sa\u00edda_n\u00e3o_carrega_e_parece_est.md": {
+    "mtime": 1787253851.7893455,
+    "ast_hash": "db17b537fcc99268d468a8e43aa6f2af",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_170246_melhorar_filtros_visuais_do_markup_e_fazer_n\u00fameros.md": {
+    "mtime": 1787253851.7893455,
+    "ast_hash": "cc3306843b30c2a6664aa441684147a8",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_171639_deixar_mais_escura_a_fonte_dentro_dos_filtros_do_m.md": {
+    "mtime": 1787253851.7903535,
+    "ast_hash": "c7d6526e37d18270577647d7c7b91f0c",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_172151_ajustar_c\u00edrculo_decorativo_do_t\u00edtulo_que_ultrapass.md": {
+    "mtime": 1787253851.7913558,
+    "ast_hash": "927e0e48c95d52605890c5f0e0863e8f",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_172411_restaurar_c\u00edrculo_parcial_grande_no_t\u00edtulo_do_mark.md": {
+    "mtime": 1787253851.792355,
+    "ast_hash": "c9941b49fdd2ef5155cbb509ec285a14",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_173511_restringir_valores_do_bling_no_entrada_x_sa\u00edda_\u00e0s.md": {
+    "mtime": 1787253851.792355,
+    "ast_hash": "3b490bd6f7e0efa4c0fe689557abd4be",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_182120_excluir_bonifica\u00e7\u00e3o__vale_funcion\u00e1rio_e_devolu\u00e7\u00e3o.md": {
+    "mtime": 1787253851.7933552,
+    "ast_hash": "7d893508fecc92a55b7f17f270681223",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_182313_corrigir_valores_do_faturamento_por_vendedor_com_a.md": {
+    "mtime": 1787253851.7943623,
+    "ast_hash": "09537957a08d71b4ebc50a28caf09dfd",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_183157_separar_tops_de_venda_e_devolu\u00e7\u00e3o_no_faturamento_p.md": {
+    "mtime": 1787253851.7953534,
+    "ast_hash": "1a54b89f30065d70cc82a96c880b6437",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_185309_nas_tops_de_venda__reconhecer_somente_a_parte_da_n.md": {
+    "mtime": 1787253851.7953534,
+    "ast_hash": "b678c3a0992c16d5c3614b6d329774b3",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260811_203606_alinhar_venda_bruta_e_l\u00edquida_do_markup_ao_faturam.md": {
+    "mtime": 1787253851.796354,
+    "ast_hash": "1bb86c46e13c52f8b50e460dce988fce",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260813_143855_criar_caminho_e_tela_inicial_do_relat\u00f3rio_dre.md": {
+    "mtime": 1787253851.796354,
+    "ast_hash": "6a24d290e34cae291d9e2c6121d10d6e",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260813_144808_estruturar_a_dre_com_valores_e_percentuais_sobre_r.md": {
+    "mtime": 1787253851.7978666,
+    "ast_hash": "6cd504f3b103dcad588d8b7b0ba3475a",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260813_145332_adicionar_despesas_operacionais_e_subt\u00edtulos_\u00e0_tel.md": {
+    "mtime": 1787253851.7983913,
+    "ast_hash": "91e5482f40fd094fe0f9314583966b79",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260813_145657_permitir_dre_por_empresa_ou_grupo_consolidado.md": {
+    "mtime": 1787253851.7983913,
+    "ast_hash": "ca2ba1b05fc9b98981635c9b50c4d76c",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260813_145851_inserir_lucro_bruto_antes_do_resultado_operacional.md": {
+    "mtime": 1787253851.800408,
+    "ast_hash": "459ea3688ce412d4d8035aef77a1ca91",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260813_150152_adicionar_despesas_financeiras_e_lucro_l\u00edquido_\u00e0_d.md": {
+    "mtime": 1787253851.8033974,
+    "ast_hash": "8eeb4ff041caceba2c384b9f67440cc0",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260813_151452_configurar_grupo_centro_e_grupo_sul_na_dre.md": {
+    "mtime": 1787253851.8033974,
+    "ast_hash": "572ed11f9516a92ca031542b2e6f9963",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260813_181013_conectar_receita_bruta_e_receita_l\u00edquida_da_dre_\u00e0.md": {
+    "mtime": 1787253851.8044014,
+    "ast_hash": "97d04781a670dff8d6418f9258134625",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260813_182635_calcular_impostos_sobre_vendas_da_dre_pela_tgffin.md": {
+    "mtime": 1787253851.8054001,
+    "ast_hash": "09cf1b3647461422f40561e00546755c",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260813_183505_calcular_comiss\u00f5es_sobre_vendas_da_dre_pela_tgffin.md": {
+    "mtime": 1787253851.8063996,
+    "ast_hash": "e8cc7fcc9f989c9fed2096ac89483fc8",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260813_184243_calcular_dedu\u00e7\u00f5es_da_receita_e_abrir_detalhamento.md": {
+    "mtime": 1787253851.8063996,
+    "ast_hash": "bbb47b77a46acf7e6b917009bf162908",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260813_192616_configurar_custos_vari\u00e1veis_da_dre_por_naturezas_d.md": {
+    "mtime": 1787253851.8073993,
+    "ast_hash": "2389d3fba11b011b0adc2598ae03312c",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260813_193113_configurar_gastos_com_pessoal_da_dre_por_naturezas.md": {
+    "mtime": 1787253851.8084002,
+    "ast_hash": "e720b962aff4b9055be9bce25a70e072",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260813_193315_configurar_utilidades_e_servi\u00e7os_da_dre_por_nature.md": {
+    "mtime": 1787253851.8089108,
+    "ast_hash": "4f88f6a905de73c73867b4b30df8a9c5",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260820_190419_do_relatorio_de_entrada_x_saida_remova_o_modulo_do.md": {
+    "mtime": 1787253851.8099127,
+    "ast_hash": "16ee90e76b1fb19b436972c1014178a1",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260820_191516_fa\u00e7a_todas_as_telas_serem_responsivas_ainda_temos.md": {
+    "mtime": 1787253851.810915,
+    "ast_hash": "c7da532fe668d1f363541235254b8144",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260820_192223_ajusta_os_numeros_dos_card___pq_os_numeros_t\u00e3o_mui.md": {
+    "mtime": 1787253851.810915,
+    "ast_hash": "16e9d8862730af13b514413d0cdc9690",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260825_174006_criar_dois_relatorios__faturamento_por_vendedor_e.md": {
+    "mtime": 1787679606.5757725,
+    "ast_hash": "ed617a8da397f60d8386b7ff022b00bc",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260825_181001_criar_relatorio_de_compra_por_marca_semelhante_ao.md": {
+    "mtime": 1787681401.5373445,
+    "ast_hash": "e44a222bc549d327dec9e8c1679a3025",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260825_181624_automatizar_deploy_do_localhost_por_sftp_para__var.md": {
+    "mtime": 1787681784.6566572,
+    "ast_hash": "7fc4091f3127859c291ff38a34a8ec5b",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20260825_194031_analisar_pbix_11___transferencia_entre_lojas_e_cri.md": {
+    "mtime": 1787686831.0707335,
+    "ast_hash": "65bf8728ad19e077205ef7d29d83c2cb",
+    "semantic_hash": ""
+  },
+  "views/comprasMarcas/index.html": {
+    "mtime": 1787688712.610727,
+    "ast_hash": "2f80308f0203b94728aeba277f77a119",
+    "semantic_hash": ""
+  },
+  "views/dre/index.html": {
+    "mtime": 1788987217.1854587,
+    "ast_hash": "79ff47778066adf05e65c1b2ead0ea4f",
+    "semantic_hash": ""
+  },
+  "views/entradaSaida/index.html": {
+    "mtime": 1787688708.77878,
+    "ast_hash": "4a7f6b7f3f310856e6db9a1c104613a6",
+    "semantic_hash": ""
+  },
+  "views/faturamento/marcas.html": {
+    "mtime": 1787688711.7004824,
+    "ast_hash": "b804dd1f39e12f72ecfdf863aea78a75",
+    "semantic_hash": ""
+  },
+  "views/markup/index.html": {
+    "mtime": 1787688709.7396705,
+    "ast_hash": "3daacc2785941b98c29bbe2210607b81",
+    "semantic_hash": ""
+  },
+  "views/receitaDespesa/index.html": {
+    "mtime": 1787688707.789135,
+    "ast_hash": "44a89058f5e4c4699d7aaabafde3da31",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785789385647_ITAU_PRIME.pdf": {
+    "mtime": 1785949175.8997142,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785856660513_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.903714,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785862792550_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.9077127,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785863566782_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.9127262,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785864768852_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.917713,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785865061851_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.922714,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785865780711_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.9267192,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785867729162_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.9317212,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785868373115_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.9357173,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785870070114_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.9397163,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785870659025_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.945234,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785871640730_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.9492297,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785871767647_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.955631,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785872913782_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.9596272,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785877192038_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.9646168,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785934111077_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.969633,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785935890206_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.974617,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785938570923_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.9796295,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785938745293_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.984616,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785940521660_ITAU_PRIME_1_.pdf": {
+    "mtime": 1785949175.9896302,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785940730089_ITAU_PRIME.pdf": {
+    "mtime": 1785949175.9956293,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "uploads/boletos/1785941121502_ITAU_PRIME.pdf": {
+    "mtime": 1785949176.000626,
+    "ast_hash": "2f76f29a358c630f50bd7edfa5c33728",
+    "semantic_hash": ""
+  },
+  "controllers/fluxoCaixaController.js": {
+    "mtime": 1788987582.6258943,
+    "ast_hash": "ad4737c6e8202af1bb974fd213239ebd",
+    "semantic_hash": ""
+  },
+  "public/js/fluxo-caixa-resumo.js": {
+    "mtime": 1788987609.5747852,
+    "ast_hash": "a61f4d3f9dc6f3917d9257020e99665e",
+    "semantic_hash": ""
+  },
+  "routes/fluxoCaixaRoutes.js": {
+    "mtime": 1788987275.9327333,
+    "ast_hash": "0d0fc060394b8a25cb2de2d2f9abb278",
+    "semantic_hash": ""
+  },
+  "views/fluxoCaixa/index.html": {
+    "mtime": 1788987620.7994978,
+    "ast_hash": "16b3af8330313db5319240b521b3207b",
+    "semantic_hash": ""
+  },
+  "public/js/fluxo-caixa-detalhes.js": {
+    "mtime": 1788985155.881261,
+    "ast_hash": "f18be950432fd6648c7261b0c5bee7de",
+    "semantic_hash": ""
+  },
+  "public/js/dre-detalhes.js": {
+    "mtime": 1788985588.4067397,
+    "ast_hash": "e4172b0864758e06f3110fc2a47a37e9",
+    "semantic_hash": ""
+  },
+  "controllers/receitaManualController.js": {
+    "mtime": 1788987267.1065614,
+    "ast_hash": "da89551232eafee9176e200e4a54ecda",
+    "semantic_hash": ""
+  },
+  "public/js/receita-manual.js": {
+    "mtime": 1788988146.6304476,
+    "ast_hash": "94b1240ca779811d42496ad5a4206125",
+    "semantic_hash": ""
+  },
+  "scripts/instalar_receita_manual.py": {
+    "mtime": 1788987781.1988032,
+    "ast_hash": "eab5f79af6bf33fb6b14365e0f1b5dfd",
+    "semantic_hash": ""
+  },
+  "scripts/receita-manual-schema.sql": {
+    "mtime": 1788987756.4385488,
+    "ast_hash": "958ff5ec157b6475f62860db4c2f8167",
+    "semantic_hash": ""
+  },
+  "services/receitaManual.js": {
+    "mtime": 1788987261.1212497,
+    "ast_hash": "e034df1244e1f0d0398c4c11b748fe11",
     "semantic_hash": ""
   }
 }
