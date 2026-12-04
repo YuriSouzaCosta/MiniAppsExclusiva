@@ -1,0 +1,8 @@
+﻿-- Consulta: ApagarDup
+SELECT * FROM VW_SALDO_CONTABIL_APAGAR_YSC;
+
+-- Consulta: AreceberBoleto
+SELECT * FROM VW_SALDO_CONTABIL_RECB_BOL_YSC;
+
+-- Consulta: AreceberCartao
+SELECT * FROM VW_SALDO_CONTABIL_RECB_CAR_YSC;

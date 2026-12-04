@@ -117,6 +117,7 @@ app.use('/entrada-saida', entradaSaidaRoutes);
 app.use('/markup', markupRoutes);
 app.use('/dre', dreRoutes);
 app.use('/fluxo-caixa', fluxoCaixaRoutes);
+app.use('/saldo-contabil', require('./routes/saldoContabilRoutes'));
 app.use('/baixa-boletos', baixaBoletosRoutes);
 app.use('/gerenciamento-usuarios', gerenciamentoUsuariosRoutes);
 app.use('/permissoes-telas', permissoesTelasRoutes);

@@ -36,14 +36,14 @@ async function authenticate(username, password) {
     const senhaBanco = row.AD_SENHA;
     const ad_role = row.AD_ROLE;
 
-    console.log('authenticate(): encontrado registro:', { nomeusu, senhaBanco, ad_role });
+
 
     if (!password) {
       console.log('authenticate(): senha vazia');
       return null;
     }
     if (password !== senhaBanco) {
-      console.log('authenticate(): senha inválida. Digitado:', password, 'Banco:', senhaBanco);
+      console.log('authenticate(): senha inválida');
       return null;
     }
 
@@ -133,6 +133,7 @@ async function authenticatePdv(username, password) {
     }
 
     return {
+      authSource: 'pdv',
       username: apelido,
       role: role,
       roleName: roleName,
@@ -152,28 +153,46 @@ function generateToken(payload) {
 }
 
 // Middleware que verifica o cookie e popula req.user
-function ensureAuth(req, res, next) {
-  const token = req.cookies[COOKIE_NAME];
-  if (!token) {
-    console.log('ensureAuth(): executado para URL:', req.originalUrl);
-    console.log('ensureAuth(): cookie não encontrado, redirecionando para login');
-    if (req.originalUrl.startsWith('/pdv')) {
-      return res.redirect('/pdv/login?next=' + encodeURIComponent(req.originalUrl));
-    }
-    return res.redirect('/login?next=' + encodeURIComponent(req.originalUrl));
-  }
+async function ensureAuth(req, res, next) {
+  // Várias rotas repetem este middleware; valide uma vez por requisição.
+  if (req.authVerified) return next();
+  const pdvPath = /^\/pdv(?:\/|$)/i.test(req.originalUrl.split('?')[0]);
+  const login = pdvPath ? '/pdv/login' : '/login';
+  const reject = () => res.redirect(login + '?next=' + encodeURIComponent(req.originalUrl));
+  const token = req.cookies && req.cookies[COOKIE_NAME];
+  if (!token) return reject();
+  let payload;
+  try { payload = jwt.verify(token, JWT_SECRET); }
+  catch { return reject(); }
+  // Tokens antigos do PDV já possuem codvend. Seu ADMIN não é ADMIN da Central.
+  const source = payload.authSource || (payload.codvend != null ? 'pdv' : 'central');
+  if (source === 'pdv' && !pdvPath) return reject();
   try {
-    const payload = jwt.verify(token, JWT_SECRET);
-    req.user = payload;
-    console.log('ensureAuth(): token válido para usuário:', payload.username, 'role:', payload.role);
-    next();
-  } catch (err) {
-    console.log('ensureAuth(): token inválido ou expirado:', err.message);
-    if (req.originalUrl.startsWith('/pdv')) {
-      return res.redirect('/pdv/login?next=' + encodeURIComponent(req.originalUrl));
-    }
-    return res.redirect('/login?next=' + encodeURIComponent(req.originalUrl));
+    let user;
+    if (source === 'pdv') {
+      const result = await db.simpleExecute(`SELECT APELIDO, TIPVEND, CODVEND, CODEMP
+        FROM VW_LISTFUNCIONARIOS_VENDAS_YSC WHERE CODVEND = :codvend
+        AND UPPER(APELIDO) = :username`,
+        { codvend: payload.codvend, username: String(payload.username || '').toUpperCase() });
+      if (result.rows.length !== 1) return reject();
+      const row = result.rows[0];
+      const roles = { V: 'VENDEDOR', G: 'GERENTE', C: 'ADMIN' };
+      user = { username: row.APELIDO, nome: row.APELIDO, codvend: row.CODVEND,
+        codemp: row.CODEMP, role: roles[String(row.TIPVEND).trim()] || 'USER' };
+    } else if (source === 'central') {
+      const result = await db.simpleExecute(`SELECT NOMEUSU, AD_ROLE FROM TSIUSU
+        WHERE UPPER(NOMEUSU) = :username`, { username: String(payload.username || '').toUpperCase() });
+      if (result.rows.length !== 1 || !String(result.rows[0].AD_ROLE || '').trim()) return reject();
+      user = { username: result.rows[0].NOMEUSU, role: String(result.rows[0].AD_ROLE).trim().toUpperCase() };
+    } else return reject();
+    req.user = { ...user, authSource: source };
+    req.authVerified = true;
+    res.set('Cache-Control', 'no-store');
+  } catch (error) {
+    console.error('Falha ao validar perfil atual:', error.message);
+    return res.status(503).send('Não foi possível verificar suas permissões. Tente novamente.');
   }
+  return next();
 }
 
 // Middleware para checar role

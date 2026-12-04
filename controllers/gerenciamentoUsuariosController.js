@@ -69,6 +69,10 @@ async function screens(req, res) {
     ]);
     const roles = rolesResult.rows.map(role => ({ value: String(role.VALOR).trim(), label: role.OPCAO || role.VALOR }));
     const assignments = Object.fromEntries([...rules.entries()].map(([key, values]) => [key, [...values]]));
+    // Exibe os acessos padrão efetivos quando a tela ainda não foi configurada.
+    for (const screen of SCREENS) {
+      if (!rules.has(screen.key)) assignments[screen.key] = screen.roles || roles.map(role => role.value);
+    }
     return res.render('gerenciamento-usuarios/telas', { roles, screens: SCREENS, assignments, success: req.query.success, error: req.query.error });
   } catch (error) {
     console.error('Erro ao carregar permissões por tela:', error);

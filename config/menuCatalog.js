@@ -13,6 +13,7 @@ const DEFAULT_CATEGORIES = [
 ];
 
 const APPS = [
+  { key: 'saldo-contabil', category: 'relatorios', title: 'Saldo Contábil', description: 'Fornecedores e recebíveis por empresa', href: '/saldo-contabil', icon: 'fa-building-columns', roles: ['ADMIN'], order: 46 },
   { key: 'pdv', category: 'vendas-pdv', title: 'Sistema PDV', description: 'Ponto de venda e caixa', href: '/pdv/login', icon: 'fa-cash-register', roles: null, order: 10 },
   { key: 'faturamento', category: 'vendas-pdv', title: 'Faturamento por Vendedor', description: 'Vendas, painel e metas', href: '/faturamento', icon: 'fa-money-bill-trend-up', roles: ['ADMIN'], order: 20 },
   { key: 'consulta-vend', category: 'vendas-pdv', title: 'Consulta de Produtos', description: 'Preço e estoque', href: '/consulta-produtos/vendedor', icon: 'fa-search-dollar', roles: null, order: 30 },

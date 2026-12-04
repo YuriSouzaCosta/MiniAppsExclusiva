@@ -17,7 +17,7 @@ async function carregar(req, res) {
     if (!empresas.length) {
       return res.status(400).json({ ok: false, erro: 'Selecione pelo menos uma empresa.' });
     }
-    if (empresas.length === 7 && String(req.user?.username).trim().toUpperCase() !== 'YURIS') {
+    if (empresas.length === 7 && String(req.user == null ? undefined : req.user.username).trim().toUpperCase() !== 'YURIS') {
       return res.status(403).json({ ok: false, erro: 'O Grupo Exclusiva é restrito ao usuário YURIS.' });
     }
     const data = await receitaService.carregar(req.query.competencia, empresas);
@@ -29,7 +29,7 @@ async function carregar(req, res) {
 
 async function salvar(req, res) {
   try {
-    const data = await receitaService.salvar(req.body || {}, req.user?.username);
+    const data = await receitaService.salvar(req.body || {}, req.user == null ? undefined : req.user.username);
     res.json({ ok: true, ...data });
   } catch (error) {
     falha(res, error);

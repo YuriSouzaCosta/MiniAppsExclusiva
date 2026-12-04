@@ -271,7 +271,7 @@
                             </div>
                             <div class="info-item">
                                 <span class="info-label">Fornecedor</span>
-                                <span class="info-value">${pedido.PARCEIRO}</span>
+                                <span class="info-value">${pedido.PARCEIRO || 'N/A'}</span>
                             </div>
                             <div class="info-item">
                                 <span class="info-label">Marca</span>
@@ -295,7 +295,7 @@
                             </div>
                             <div class="info-item">
                                 <span class="info-label">Forma de Pagamento</span>
-                                <span class="info-value">${pedido.FORMA_PAGTO || ''}</span>
+                                <span class="info-value">${pedido.FORMA_PAGTO || 'N/A'}</span>
                             </div>
                         </div>
                         <div class="valor-total">

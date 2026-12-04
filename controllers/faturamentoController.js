@@ -201,15 +201,17 @@ async function apiPainel(req, res) {
 
 // ==================== Faturamento por marca / linha ====================
 // O valor da nota (ja descontado o credito de troca) e rateado pelos itens pelo
-// valor liquido do item. Assim os agrupamentos fecham com o faturamento de venda.
-async function qFaturamentoMarcas(emps, di, df, marcas, linhas, vendedoresFiltro, produtos) {
+// valor liquido do item. Devolucoes do periodo usam o mesmo rateio e os mesmos
+// filtros de marca/vendedor, abatendo apenas o valor (contagens seguem de vendas).
+async function qFaturamentoMarcas(emps, di, df, marcas, linhas, vendedoresFiltro, produtos, tipoPessoa = '') {
   const binds = { di, df };
   const empIn = empClause(emps, binds);
   const base = `WITH CREDITOS AS (
       SELECT NUNOTA, SUM(NVL(VLRDESDOB,0)) CREDITO
         FROM TGFFIN WHERE CODTIPTIT IN (${CREDCLI_SQL}) GROUP BY NUNOTA
     ), ITENS_RAW AS (
-      SELECT CAB.NUNOTA, NVL(ITE.CODVEND,CAB.CODVEND) CODVEND,
+      SELECT CAB.NUNOTA, CAB.TIPMOV, PAR.TIPPESSOA,
+             NVL(ITE.CODVEND,CAB.CODVEND) CODVEND,
              NVL(VEN.APELIDO,'(sem vendedor)') APELIDO,
              ITE.CODPROD, PRO.DESCRPROD, NVL(ITE.QTDNEG,0) QTDNEG,
              NVL(MAR.DESCRICAO,NVL(PRO.MARCA,'(sem marca)')) MARCA,
@@ -217,14 +219,17 @@ async function qFaturamentoMarcas(emps, di, df, marcas, linhas, vendedoresFiltro
              GREATEST(NVL(ITE.VLRTOT,0)-NVL(ITE.VLRDESC,0),0) VALOR_ITEM,
              SUM(GREATEST(NVL(ITE.VLRTOT,0)-NVL(ITE.VLRDESC,0),0)) OVER (PARTITION BY CAB.NUNOTA) TOTAL_ITENS,
              COUNT(*) OVER (PARTITION BY CAB.NUNOTA) QTD_LINHAS,
-             GREATEST(NVL(CAB.VLRNOTA,0)-NVL(CR.CREDITO,0),0) VLR_VENDA
+             CASE WHEN CAB.TIPMOV='V'
+                  THEN GREATEST(NVL(CAB.VLRNOTA,0)-NVL(CR.CREDITO,0),0)
+                  ELSE NVL(CAB.VLRNOTA,0) END VLR_VENDA
         FROM TGFCAB CAB
         JOIN TGFITE ITE ON ITE.NUNOTA=CAB.NUNOTA
         JOIN TGFPRO PRO ON PRO.CODPROD=ITE.CODPROD
+        LEFT JOIN TGFPAR PAR ON PAR.CODPARC=CAB.CODPARC
         LEFT JOIN TGFMAR MAR ON MAR.CODIGO=PRO.CODMARCA
         LEFT JOIN TGFVEN VEN ON VEN.CODVEND=NVL(ITE.CODVEND,CAB.CODVEND)
         LEFT JOIN CREDITOS CR ON CR.NUNOTA=CAB.NUNOTA
-       WHERE CAB.TIPMOV='V' AND CAB.CODTIPOPER IN (${TOPS_VENDA_SQL})
+       WHERE ${movimentoFaturamento('CAB')}
          AND CAB.STATUSNOTA='L' AND ${filtroTipoNegociacao('CAB')}
          AND CAB.CODEMP IN (${empIn})
          AND TRUNC(CAB.DTNEG) BETWEEN TO_DATE(:di,'YYYY-MM-DD') AND TO_DATE(:df,'YYYY-MM-DD')
@@ -234,9 +239,16 @@ async function qFaturamentoMarcas(emps, di, df, marcas, linhas, vendedoresFiltro
                                 ELSE 1/R.QTD_LINHAS END VALOR_VENDA
         FROM ITENS_RAW R
     )`;
-  const metricas = `ROUND(SUM(VALOR_VENDA),2) VALOR_VENDA,
-      SUM(QTDNEG) TOTAL_ITENS, COUNT(DISTINCT CODPROD) ITENS_UNICOS,
-      COUNT(DISTINCT NUNOTA) TOTAL_VENDAS`;
+  const metricas = `ROUND(SUM(CASE WHEN TIPMOV='V' THEN VALOR_VENDA ELSE -VALOR_VENDA END),2) VALOR_VENDA,
+      ROUND(SUM(CASE WHEN TIPMOV='V' THEN VALOR_VENDA ELSE 0 END),2) VALOR_BRUTO,
+      ROUND(SUM(CASE WHEN TIPMOV='D' THEN VALOR_VENDA ELSE 0 END),2) VALOR_DEVOLUCAO,
+      ROUND(SUM(CASE WHEN TIPPESSOA='F' THEN
+        CASE WHEN TIPMOV='V' THEN VALOR_VENDA ELSE -VALOR_VENDA END ELSE 0 END),2) VALOR_CPF,
+      ROUND(SUM(CASE WHEN TIPPESSOA='J' THEN
+        CASE WHEN TIPMOV='V' THEN VALOR_VENDA ELSE -VALOR_VENDA END ELSE 0 END),2) VALOR_CNPJ,
+      SUM(CASE WHEN TIPMOV='V' THEN QTDNEG ELSE 0 END) TOTAL_ITENS,
+      COUNT(DISTINCT CASE WHEN TIPMOV='V' THEN CODPROD END) ITENS_UNICOS,
+      COUNT(DISTINCT CASE WHEN TIPMOV='V' THEN NUNOTA END) TOTAL_VENDAS`;
   const allBinds = { ...binds };
   const addFiltro = (lista, campo, prefixo, alvo) => {
     if (!lista.length) return '';
@@ -245,6 +257,7 @@ async function qFaturamentoMarcas(emps, di, df, marcas, linhas, vendedoresFiltro
     }).join(',')})`;
   };
   let filtro = 'WHERE 1=1';
+  filtro += addFiltro(tipoPessoa ? [tipoPessoa] : [], 'TIPPESSOA', 'pessoa', binds);
   filtro += addFiltro(marcas, 'MARCA', 'mar', binds);
   filtro += addFiltro(linhas, 'LINHA', 'lin', binds);
   filtro += addFiltro(vendedoresFiltro, 'CODVEND', 'ven', binds);
@@ -257,7 +270,9 @@ async function qFaturamentoMarcas(emps, di, df, marcas, linhas, vendedoresFiltro
     db.simpleExecute(`${base} SELECT ${metricas} FROM MOV ${filtro}`, binds)
   ]);
   const met = row => ({
-    valor_venda: r2(row.VALOR_VENDA), total_itens: Number(row.TOTAL_ITENS) || 0,
+    valor_venda: r2(row.VALOR_VENDA), valor_bruto: r2(row.VALOR_BRUTO),
+    valor_cpf: r2(row.VALOR_CPF), valor_cnpj: r2(row.VALOR_CNPJ),
+    valor_devolucao: r2(row.VALOR_DEVOLUCAO), total_itens: Number(row.TOTAL_ITENS) || 0,
     itens_unicos: Number(row.ITENS_UNICOS) || 0, total_vendas: Number(row.TOTAL_VENDAS) || 0
   });
   return {
@@ -274,7 +289,11 @@ async function apiMarcas(req, res) {
     const di = validData(req.query.dt_ini), df = validData(req.query.dt_fin);
     const marcas = parseTextos(req.query.marca), linhas = parseTextos(req.query.linha);
     const vendedores = parseEmps(req.query.vend), produtos = parseEmps(req.query.codprod);
-    res.json({ ...(await qFaturamentoMarcas(emps, di, df, marcas, linhas, vendedores, produtos)), dt_ini: di, dt_fin: df, emps, marcas, linhas, vendedores_filtro: vendedores, produtos });
+    const tipoPessoa = req.query.tipo_pessoa || '';
+    if (!['', 'F', 'J'].includes(tipoPessoa)) {
+      return res.status(400).json({ erro: 'Tipo de pessoa inválido. Selecione Todos, Varejo ou INSTITUCIONAL.' });
+    }
+    res.json({ ...(await qFaturamentoMarcas(emps, di, df, marcas, linhas, vendedores, produtos, tipoPessoa)), dt_ini: di, dt_fin: df, emps, marcas, linhas, vendedores_filtro: vendedores, produtos, tipo_pessoa: tipoPessoa });
   } catch (e) {
     console.error('faturamento apiMarcas:', e);
     res.status(500).json({ erro: String(e.message || e) });

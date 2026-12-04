@@ -2,6 +2,7 @@ const db = require('./db/oracle');
 const NO_ROLES = '__NONE__';
 
 const SCREENS = [
+  { key: 'saldo-contabil', label: 'Saldo Contábil', prefix: '/saldo-contabil', roles: ['ADMIN'] },
   { key: 'transferencias', label: 'Transferências', prefix: '/transferencias', roles: ['ADMIN'] },
   { key: 'analise-transferencias', label: 'Análise de Transferências', prefix: '/analise-transferencias', roles: ['ADMIN'] },
   { key: 'requisicoes', label: 'Requisições entre Lojas', prefix: '/requisicoes', roles: null },
@@ -25,9 +26,22 @@ const SCREENS = [
   { key: 'pedidos-compras', label: 'Pedidos de Compra', prefix: '/pedidosCompras', roles: ['ADMIN', 'ASS_COMPRA'] }
 ];
 
+const PURCHASE_PATHS = new Set([
+  '/listaPedidos', '/fazerPedidos', '/finalizarPedidos', '/pedidosFinalizados',
+  '/carregarMarcas', '/carregarFornecedores', '/carregarFormaPagamentos', '/criarPedido',
+  '/consultarPedidos', '/consultarPedidosFeitos', '/consultarPedidosCompleto', '/loadPedidos',
+  '/fecharPedido', '/finalizarPedidoFinal', '/exportarPdf', '/salvarPedidos',
+  '/atualizarPedidoFeito', '/carregarItensSankhya', '/salvarItensSankhya',
+  '/finalizarPedidoComValores', '/painel', '/api/painel-dados'
+].map(path => path.toLowerCase()));
+
 function screenForPath(pathname) {
+  pathname = String(pathname).split('?')[0].toLowerCase().replace(/\/+$/, '') || '/';
+  if (PURCHASE_PATHS.has(pathname) || /^\/reprocessar-pedido(?:\/|$)/.test(pathname)) {
+    return SCREENS.find(screen => screen.key === 'pedidos-compras');
+  }
   return [...SCREENS].sort((a, b) => b.prefix.length - a.prefix.length)
-    .find(screen => pathname === screen.prefix || pathname.startsWith(`${screen.prefix}/`));
+    .find(screen => pathname === screen.prefix.toLowerCase() || pathname.startsWith(`${screen.prefix.toLowerCase()}/`));
 }
 
 async function loadRules() {
@@ -44,7 +58,9 @@ async function loadRules() {
 async function enforceScreenAccess(req, res, next) {
   const screen = screenForPath(req.path);
   const role = String(req.user && req.user.role || '').trim();
-  if (!screen || role === 'ADMIN') return next();
+  if (!screen) return next();
+  if (!req.user) return res.status(401).send('Autenticação necessária.');
+  if (role === 'ADMIN') return next();
   const defaultAllowed = !screen.roles || screen.roles.includes(role);
   try {
     const rules = await loadRules();
@@ -58,7 +74,7 @@ async function enforceScreenAccess(req, res, next) {
   } catch (error) {
     // Se a tabela estiver indisponível, mantém a segurança padrão de cada tela.
     if (error.errorNum !== 942) console.error('Erro ao conferir permissão de tela:', error);
-    if (defaultAllowed) return next();
+    if (error.errorNum === 942 && defaultAllowed) return next();
     return res.status(403).send('Você não possui permissão para acessar esta tela.');
   }
 }

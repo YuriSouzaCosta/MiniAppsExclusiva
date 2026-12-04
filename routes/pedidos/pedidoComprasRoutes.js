@@ -27,6 +27,7 @@ router.post('/atualizarPedidoFeito', ensureAuth, pedidoComprasController.atualiz
 router.get('/carregarItensSankhya', ensureAuth, pedidoComprasController.carregarItensSankhya);
 router.post('/salvarItensSankhya', ensureAuth, pedidoComprasController.salvarItensSankhya);
 router.post('/finalizarPedidoComValores', ensureAuth, pedidoComprasController.finalizarPedidoComValores);
+router.post('/autoFinalizarPedidosExpirados', ensureAuth, pedidoComprasController.triggerAutoFinalizar);
 
 if (pedidoComprasController.reprocessarPedido) {
     router.post('/reprocessar-pedido/:id', ensureAuth, pedidoComprasController.reprocessarPedido);

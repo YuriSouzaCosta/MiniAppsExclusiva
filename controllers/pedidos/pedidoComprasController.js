@@ -172,12 +172,72 @@ async function criarPedido(req, res) {
     }
 }
 
+// Auto-finaliza pedidos com mais de 90 dias da data do pedido sem envio ao Sankhya
+async function autoFinalizarPedidosExpirados(connection) {
+    let conn = connection;
+    let shouldClose = false;
+    try {
+        if (!conn) {
+            conn = await db.getConnection();
+            shouldClose = true;
+        }
+        const result = await conn.execute(
+            `UPDATE CABECALHO_PEDIDO_YSC 
+                SET ANDAMENTO = 'FINALIZADO' 
+              WHERE (ANDAMENTO IS NULL OR UPPER(ANDAMENTO) != 'FINALIZADO')
+                AND DATA_PEDIDO IS NOT NULL 
+                AND TRUNC(DATA_PEDIDO) < TRUNC(SYSDATE) - 90`,
+            {},
+            { autoCommit: true }
+        );
+        if (result && result.rowsAffected > 0) {
+            console.log(`[PEDIDOS COMPRAS] ${result.rowsAffected} pedido(s) com mais de 90 dias finalizado(s) automaticamente (sem envio ao Sankhya).`);
+        }
+        return result ? result.rowsAffected : 0;
+    } catch (err) {
+        console.error('[PEDIDOS COMPRAS] Erro ao auto-finalizar pedidos expirados (>90 dias):', err.message);
+        return 0;
+    } finally {
+        if (shouldClose && conn) {
+            try {
+                await conn.close();
+            } catch (e) {
+                console.error('[PEDIDOS COMPRAS] Erro ao fechar conexão em autoFinalizarPedidosExpirados:', e.message);
+            }
+        }
+    }
+}
+
+async function triggerAutoFinalizar(req, res) {
+    try {
+        const total = await autoFinalizarPedidosExpirados();
+        res.json({ success: true, message: `${total} pedido(s) com mais de 90 dias finalizado(s) automaticamente.`, total });
+    } catch (err) {
+        res.status(500).json({ success: false, error: 'Erro ao auto-finalizar pedidos expirados', details: err.message });
+    }
+}
+
+// Agendar verificação periódica automática (a cada 1 hora)
+setInterval(() => {
+    autoFinalizarPedidosExpirados().catch(err => {
+        console.error('[PEDIDOS COMPRAS] Erro no job periódico de auto-finalização:', err.message);
+    });
+}, 60 * 60 * 1000);
+
+// Execução inicial após subida da aplicação
+setTimeout(() => {
+    autoFinalizarPedidosExpirados().catch(err => {
+        console.error('[PEDIDOS COMPRAS] Erro na auto-finalização inicial:', err.message);
+    });
+}, 5000);
+
 // List orders
 async function consultarPedidos(req, res) {
     console.log('=== CONSULTAR PEDIDOS - API chamada ===');
     let conn;
     try {
         conn = await db.getConnection();
+        await autoFinalizarPedidosExpirados(conn);
         const result = await conn.execute(
             `SELECT NUMERO_PEDIDO, MARCA, DATA_PEDIDO, DATA_INICIAL, DATA_FINAL, GRUPO, ANDAMENTO 
              FROM CABECALHO_PEDIDO_YSC 
@@ -208,6 +268,7 @@ async function consultarPedidosFeitos(req, res) {
     let conn;
     try {
         conn = await db.getConnection();
+        await autoFinalizarPedidosExpirados(conn);
         const result = await conn.execute(
             `SELECT NUMERO_PEDIDO, MARCA, DATA_PEDIDO, DATAFATURAMENTO, DATAENTREGA, 
                     GRUPO, ANDAMENTO, VLRTOTAL, CODEMP
@@ -239,6 +300,7 @@ async function consultarPedidosCompleto(req, res) {
     let conn;
     try {
         conn = await db.getConnection();
+        await autoFinalizarPedidosExpirados(conn);
         const result = await conn.execute(
             `SELECT NUMERO_PEDIDO, NUNOTA, PARCEIRO,GRUPO, MARCA, DATA_PEDIDO, DATAFATURAMENTO, 
                     DATAENTREGA, EMPRESA, ANDAMENTO, FORMA_PAGTO, VLRTOTAL 
@@ -1133,5 +1195,7 @@ module.exports = {
     finalizarPedidoComValores,
     painelPedidos,
     getPainelDados,
-    reprocessarPedido
+    reprocessarPedido,
+    autoFinalizarPedidosExpirados,
+    triggerAutoFinalizar
 };

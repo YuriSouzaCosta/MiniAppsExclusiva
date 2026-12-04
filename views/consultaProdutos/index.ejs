@@ -288,7 +288,7 @@
 
         async function loadMarcas() {
             try {
-                const response = await axios.get('/consulta-produtos/api/marcas');
+                const response = await axios.get('/consulta-produtos<%= isVendedor ? '/vendedor' : '' %>/api/marcas');
                 const select = document.getElementById('selectMarcas');
                 response.data.forEach(marca => {
                     const option = document.createElement('option');
@@ -319,7 +319,7 @@
             tbody.innerHTML = '<tr><td colspan="7" class="text-center"><div class="spinner-border text-primary" role="status"></div></td></tr>';
 
             try {
-                const response = await axios.get('/consulta-produtos/api/produtos', {
+                const response = await axios.get('/consulta-produtos<%= isVendedor ? '/vendedor' : '' %>/api/produtos', {
                     params: { term, marca }
                 });
                 displayProducts(response.data);
@@ -443,7 +443,7 @@
 
         async function loadStock(codProd) {
             try {
-                const response = await axios.get('/consulta-produtos/api/estoque', {
+                const response = await axios.get('/consulta-produtos<%= isVendedor ? '/vendedor' : '' %>/api/estoque', {
                     params: { codProd }
                 });
                 displayStock(response.data);

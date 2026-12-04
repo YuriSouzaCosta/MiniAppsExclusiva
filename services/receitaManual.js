@@ -97,11 +97,12 @@ async function salvar({ competencia, empresa, valores, versao }, usuario) {
   validarPeriodo(competencia, [empresa]);
   const userStr = String(usuario || 'SISTEMA').trim().slice(0, 100);
 
-  const pix = parseValor(valores?.pix);
-  const cartao = parseValor(valores?.cartao);
-  const deposito = parseValor(valores?.deposito);
-  const boleto = parseValor(valores?.boleto);
-  const dinheiro = parseValor(valores?.dinheiro);
+  const valoresReceita = valores == null ? {} : valores;
+  const pix = parseValor(valoresReceita.pix);
+  const cartao = parseValor(valoresReceita.cartao);
+  const deposito = parseValor(valoresReceita.deposito);
+  const boleto = parseValor(valoresReceita.boleto);
+  const dinheiro = parseValor(valoresReceita.dinheiro);
   const total = Math.round((pix + cartao + deposito + boleto + dinheiro) * 100) / 100;
 
   try {

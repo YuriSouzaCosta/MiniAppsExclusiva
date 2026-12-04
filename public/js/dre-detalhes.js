@@ -6,6 +6,7 @@
   const subtitle = document.getElementById('detailSubtitle');
   const categories = {
     'Impostos sobre vendas': 'impostos', 'Comissões sobre vendas': 'comissoes',
+    'Taxas de Cartões': 'taxas_cartao',
     'Custos Variáveis': 'custos_variaveis', 'Gastos com Pessoal': 'pessoal',
     'Utilidades e Serviços': 'utilidades', 'Aluguel': 'aluguel',
     'Taxas e Contribuições': 'taxas', 'Marketing': 'marketing',
@@ -86,7 +87,7 @@
     event.preventDefault();
     event.stopImmediatePropagation();
     label = rows.get(row);
-    filters = { competencia: document.getElementById('competencia').value,
+    filters = { ...filtrosDataDre(),
       empresas: document.getElementById('escopo').value, categoria: categories[label] };
     show();
   }

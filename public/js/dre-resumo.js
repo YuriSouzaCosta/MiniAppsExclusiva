@@ -10,7 +10,7 @@ function calcularDre(data) {
     margemBruta: margem / 100,
     lucroBruto: bruto / 100,
     lucroLiquido: (bruto - valor('financeiras') - valor('proLabore')) / 100,
-    deducoes: (valor('impostos') + valor('comissoes')) / 100
+    deducoes: (valor('impostos') + valor('comissoes') + valor('taxasCartao')) / 100
   };
 }
 
@@ -20,7 +20,7 @@ async function carregarDre() {
   status.textContent = 'Consultando a DRE no Oracle…';
   try {
     const params = new URLSearchParams({
-      competencia: document.getElementById('competencia').value,
+      ...filtrosDataDre(),
       empresas: escopo.value
     });
     const response = await fetch('/dre/api/resumo?' + params);
@@ -33,6 +33,7 @@ async function carregarDre() {
       'Deduções da Receita': total.deducoes,
       'Impostos sobre vendas': data.impostos,
       'Comissões sobre vendas': data.comissoes,
+      'Taxas de Cartões': data.taxasCartao,
       'Receita após deduções': data.receitaLiquida,
       'Custos Variáveis': data.custosVariaveis,
       'Margem Bruta': total.margemBruta,
