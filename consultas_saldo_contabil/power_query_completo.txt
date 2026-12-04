@@ -1,0 +1,35 @@
+﻿// Consulta: ApagarDup
+let
+    Fonte = Oracle.Database("10.100.1.19:1521/orcl", [HierarchicalNavigation=true, Query="SELECT * FROM VW_SALDO_CONTABIL_APAGAR_YSC"]),
+    #"Coluna Condicional Adicionada" = Table.AddColumn(Fonte, "Personalizar", each if [DHBAIXA] > #datetime(2001, 1, 21, 0, 0, 0) then "S" else "N"),
+    #"Colunas Removidas" = Table.RemoveColumns(#"Coluna Condicional Adicionada",{"Personalizar"}),
+    #"Linhas Filtradas" = Table.SelectRows(#"Colunas Removidas", each true)
+in
+    #"Linhas Filtradas"
+
+// Consulta: AreceberBoleto
+let
+    Fonte = Oracle.Database("10.100.1.19:1521/orcl", [HierarchicalNavigation=true, Query="SELECT * FROM VW_SALDO_CONTABIL_RECB_BOL_YSC"]),
+    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"VLRDESDOB", Currency.Type}})
+in
+    #"Tipo Alterado"
+
+// Consulta: AreceberCartao
+let
+    Fonte = Oracle.Database("10.100.1.19:1521/orcl", [HierarchicalNavigation=true, Query="SELECT * FROM VW_SALDO_CONTABIL_RECB_CAR_YSC"]),
+    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"VLRDESDOB", Currency.Type}})
+in
+    #"Tipo Alterado"
+
+// Consulta: ultUpdate
+let
+    Fonte = DateTime.LocalNow()
+in
+    Fonte
+
+// Consulta: SITUACAO
+let
+    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45WCnD1c3H1C3FVitWJVnJy9IxwdPFXio0FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [situacao = _t]),
+    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"situacao", type text}})
+in
+    #"Tipo Alterado"

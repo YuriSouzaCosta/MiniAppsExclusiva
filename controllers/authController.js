@@ -8,7 +8,7 @@ const JWT_EXPIRES = process.env.JWT_EXPIRES || '7d';
 
 async function authenticate(username, password) {
   let conn;
-  console.log('Dados recebidos no login:', username, ' SENHA : ', password != null ? password : '(sem senha)');
+
   try {
     // Obter conexão com o banco de dados
     conn = await db.getConnection(); // Alterado para obter a conexão corretamente
@@ -22,7 +22,7 @@ async function authenticate(username, password) {
     `;
     const binds = { usuario_uc, password };
 
-    console.log('Autenticando com:', binds);
+
     const result = await conn.execute(query, binds);
 
     if (!result.rows || result.rows.length === 0) {
@@ -31,7 +31,7 @@ async function authenticate(username, password) {
     }
 
     const userRow = result.rows[0];
-    console.log('authenticate: encontrado usuário:', userRow);
+
 
     const nomeusu = userRow.NOMEUSU;
     const senhaBanco = userRow.AD_SENHA;
@@ -39,7 +39,7 @@ async function authenticate(username, password) {
 
     // Se for senha em texto puro:
     if (password !== senhaBanco) {
-      console.log('Senha inválida. Digitado:', password, 'Banco:', senhaBanco);
+
       return null;
     }
 
@@ -97,7 +97,7 @@ async function postLogin(req, res) {
 
     console.log('postLogin: autenticação bem-sucedida para:', username, 'role:', user.role);
 
-    const token = generateToken({ username: user.username, role: user.role });
+    const token = generateToken({ username: user.username, role: user.role, authSource: 'central' });
 
     // Configuração manual do cookie
     res.cookie(COOKIE_NAME, token, {
@@ -107,7 +107,7 @@ async function postLogin(req, res) {
       maxAge: 7 * 24 * 60 * 60 * 1000 // 7 dias em milissegundos
     });
 
-    console.log('postLogin: token gerado e cookie enviado para:', username, 'Token:', token);
+
 
     return res.redirect('/');
   } catch (err) {
@@ -121,23 +121,7 @@ function postLogout(req, res) {
   return res.redirect('/login');
 }
 
-function ensureAuth(req, res, next) {
-  const token = req.cookies[process.env.COOKIE_NAME || 'auth_token'];
-
-  if (!token) {
-    console.log('ensureAuth(): cookie não encontrado, redirecionando para login');
-    return res.redirect('/login');
-  }
-
-  try {
-    const decoded = jwt.verify(token, process.env.JWT_SECRET);
-    req.user = decoded; // Adiciona os dados do usuário à requisição
-    next();
-  } catch (err) {
-    console.log('ensureAuth(): token inválido, redirecionando para login');
-    return res.redirect('/login');
-  }
-}
+const { ensureAuth } = require('../middleware/authMiddleware');
 
 module.exports = {
   postLogin,

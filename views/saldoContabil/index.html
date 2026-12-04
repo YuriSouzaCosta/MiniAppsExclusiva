@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Saldo Contábil · Exclusiva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/saldo-contabil.css">
+  <script src="/js/saldo-contabil.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <img class="logo" src="/images/logo.png" alt="Exclusiva">
+    <div class="title"><small>Inteligência financeira</small><strong>Relatório Saldo Contábil</strong></div>
+    <a class="back" href="/">← Central de Acessos</a>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="titulo">
+      <div class="eyebrow">Saldo Contábil</div>
+      <h1 id="titulo">Fornecedores e recebíveis</h1>
+      <p>Consulte os títulos financeiros e acompanhe os valores de cada empresa por tipo de recebimento.</p>
+      <form id="filtros" class="filters">
+        <fieldset><legend>Data de negociação</legend><div class="periodo"><label>De<input type="date" name="negInicio"></label><label>Até<input type="date" name="negFim"></label></div></fieldset>
+        <fieldset><legend>Data de vencimento</legend><div class="periodo"><label>De<input type="date" name="vencInicio"></label><label>Até<input type="date" name="vencFim"></label></div></fieldset>
+        <label class="situacao">Situação<select name="situacao"><option value="pendente">Pendente</option><option value="baixado">Baixado</option><option value="todos">Baixado e pendente</option></select></label>
+        <label class="situacao">Tipo de lançamento<select name="tipo"><option value="notas">Notas</option><option value="orcamentos">Orçamentos</option><option value="total">Total (Notas + Orçamentos)</option></select></label>
+        <div class="actions"><button type="submit" id="consultar">Gerar relatório</button><button type="button" id="limpar" class="secondary">Limpar filtros</button></div>
+      </form>
+    </section>
+    <p id="status" class="notice" role="status" aria-live="polite"></p>
+    <div class="section-head"><div><h2>Saldos por empresa</h2><p>Abra cada grupo para consultar seu descritivo.</p></div><div class="report-actions"><span class="atualizacao">Última consulta: <time id="atualizacao">—</time></span><button type="button" id="imprimir" class="print">Imprimir</button></div></div>
+    <section id="cards" aria-label="Saldos por empresa"></section>
+    <p class="nota">Valores originais dos títulos financeiros (sem juros, multas ou descontos da baixa). Somente lançamentos reais, sem provisões. Os dois períodos são aplicados em conjunto; datas em branco não restringem o período. A situação é a atual do título.</p>
+  </main>
+</body>
+</html>

@@ -5,7 +5,7 @@ async function index(req, res) {
     console.log('=== CONSULTA PRODUTOS INDEX - Rota acessada ===');
     console.log('Path:', req.path);
     // Determine if it's the full version or seller version based on the route path
-    const isVendedor = req.path.includes('vendedor');
+    const isVendedor = req.path.toLowerCase().includes('vendedor');
     console.log('isVendedor:', isVendedor);
     res.render('consultaProdutos/index', { user: req.user, isVendedor });
 }
@@ -56,8 +56,8 @@ async function searchProducts(req, res) {
         refforn, 
         ROUND(preco, 2) AS PRECO, 
         marca, 
-        ROUND(custo, 2) AS CUSTO, 
-        TO_CHAR(ULT_COMPRA, 'DD/MM/YYYY') AS ULT_COMPRA 
+        ${req.consultaSemCusto ? 'NULL' : 'ROUND(custo, 2)'} AS CUSTO,
+        ${req.consultaSemCusto ? 'NULL' : "TO_CHAR(ULT_COMPRA, 'DD/MM/YYYY')"} AS ULT_COMPRA
       FROM VW_CONSULTA_SITE_YSC 
       WHERE 1=1
     `;
@@ -99,8 +99,7 @@ async function searchProducts(req, res) {
             REFFORN: row.REFFORN,
             PRECO: row.PRECO,
             MARCA: row.MARCA,
-            CUSTO: row.CUSTO,
-            ULT_COMPRA: row.ULT_COMPRA
+            ...(req.consultaSemCusto ? {} : { CUSTO: row.CUSTO, ULT_COMPRA: row.ULT_COMPRA })
         }));
 
         res.json(products);
